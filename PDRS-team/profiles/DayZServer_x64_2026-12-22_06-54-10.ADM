@@ -1,0 +1,52 @@
+
+
+******************************************************************************
+AdminLog started on 2026-12-22 at 06:54:10
+06:56:29 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk=) is connecting
+06:56:30 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4=) is connecting
+06:56:47 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4480.9, 2467.7, 5.9>) is connected
+06:56:47 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<10897.1, 2588.3, 3.8>) is connected
+06:58:13 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4739.7, 2522.0, 11.7>)[HP: 86.075] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.6, 2515.6, 11.1>) into Torso(6) for 13.925 damage (Bullet_308WinTracer) with M70 Tundra from 62.2024 meters 
+06:58:13 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.3, 2515.7, 11.1>)[HP: 55.6954] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4739.7, 2521.9, 11.7>) into Torso(26) for 44.3046 damage (Bullet_308Win) with M70 Tundra from 61.9575 meters 
+06:58:13 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4800.2, 2516.9, 11.1>) is unconscious
+06:58:21 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.0, 2517.2, 11.1>)[HP: 10.9655] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4766.3, 2514.6, 11.7>) into Torso(34) for 45 damage (Bullet_308Win) with M70 Tundra from 34.8226 meters 
+06:58:24 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.0, 2517.2, 11.1>)[HP: 0] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4775.9, 2515.9, 11.6>) into Torso(34) for 45 damage (Bullet_308Win) with M70 Tundra from 25.1196 meters 
+06:58:24 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.0, 2517.2, 11.1>) killed by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4775.9, 2515.9, 11.6>) with M70 Tundra from 25.1196 meters 
+06:58:27 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.0, 2517.2, 11.1>) is choosing to respawn
+06:58:38 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<10847.1, 2638.3, 6.2>) is connected
+06:59:43 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4705.9, 2508.0, 11.3>)[HP: 57.0723] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4750.2, 2425.8, 8.4>) into Torso(6) for 42.9277 damage (Bullet_308WinTracer) with M70 Tundra from 93.4813 meters 
+06:59:43 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4706.5, 2508.1, 11.3>) is unconscious
+06:59:57 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4705.8, 2508.6, 11.3>) regained consciousness
+06:59:58 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4706.2, 2509.1, 11.3>)[HP: 12.5233] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4717.5, 2488.3, 10.5>) into LeftLeg(8) for 180 damage (Bullet_308WinTracer) with M70 Tundra from 23.6529 meters 
+06:59:58 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4706.2, 2509.1, 11.3>)[HP: 0] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4717.5, 2488.3, 10.5>) into Torso(12) for 15.1221 damage (Bullet_308WinTracer) with M70 Tundra from 23.6529 meters 
+06:59:58 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4706.2, 2509.1, 11.3>) killed by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4717.5, 2488.3, 10.5>) with M70 Tundra from 23.6529 meters 
+07:00:04 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<10672.8, 2277.4, 7.5>) is connected
+07:01:25 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4752.6, 2528.9, 11.7>)[HP: 60.9281] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4818.6, 2577.1, 8.9>) into Torso(31) for 28.9318 damage (Bullet_308Win) with M70 Tundra from 81.7882 meters 
+07:01:28 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4741.1, 2522.8, 11.7>)[HP: 32.2587] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4812.3, 2576.0, 8.9>) into Torso(16) for 28.7594 damage (Bullet_308Win) with M70 Tundra from 88.9554 meters 
+07:01:35 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4740.3, 2520.6, 11.8>)[HP: 17.901] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.4, 2568.7, 9.1>) into LeftArm(18) for 145.378 damage (Bullet_308Win) with M70 Tundra from 77.8258 meters 
+07:01:35 | Player "[pd] kick" (DEAD) (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4740.3, 2520.6, 11.8>)[HP: 0] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.4, 2568.7, 9.1>) into Torso(24) for 27.5266 damage (Bullet_308Win) with M70 Tundra from 77.8258 meters 
+07:01:35 | Player "[pd] kick" (DEAD) (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4740.3, 2520.6, 11.8>) killed by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4801.4, 2568.7, 9.1>) with M70 Tundra from 77.8258 meters 
+07:01:48 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<6034.0, 2171.1, 8.3>) is connected
+07:03:39 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4822.7, 2499.3, 10.2>)[HP: 55] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4865.9, 2499.8, 9.5>) into LeftLeg(10) for 180 damage (Bullet_308WinTracer) with M70 Tundra from 43.1865 meters 
+07:03:39 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4822.7, 2499.3, 10.2>)[HP: 42.5371] hit by Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4865.9, 2499.8, 9.5>) into Torso(11) for 12.4629 damage (Bullet_308WinTracer) with M70 Tundra from 43.1865 meters 
+07:03:39 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4822.7, 2499.3, 10.2>) is unconscious
+07:03:51 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4835.9, 2499.8, 10.2>) performed EmoteSitA with TF_SCAR_L_Black
+07:04:04 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4836.1, 2499.8, 10.2>) has been disconnected
+07:04:07 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk=) is connecting
+07:04:21 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4836.2, 2499.8, 10.2>) is connected
+07:04:23 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4477, 2467, 6.1>) regained consciousness
+07:04:46 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4486.0, 2465.0, 5.8>) is unconscious
+07:05:17 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4485.2, 2464.8, 5.8>) regained consciousness
+07:06:29 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>)[HP: 68.9916] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4493.5, 2460.9, 5.6>) into Torso(32) for 31.0084 damage (Bullet_545x39) with AN-94M «Abakan» from 1.73426 meters 
+07:06:29 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>)[HP: 37.9836] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4493.5, 2460.9, 5.6>) into Torso(32) for 31.008 damage (Bullet_545x39) with AN-94M «Abakan» from 1.73426 meters 
+07:06:30 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>)[HP: 6.98022] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4493.5, 2460.9, 5.6>) into Torso(23) for 31.0034 damage (Bullet_545x39) with AN-94M «Abakan» from 1.73426 meters 
+07:06:30 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>)[HP: 0] hit by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4493.5, 2460.9, 5.6>) into Torso(23) for 31.0008 damage (Bullet_545x39) with AN-94M «Abakan» from 1.73426 meters 
+07:06:30 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>) killed by Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<4493.5, 2460.9, 5.6>) with AN-94M «Abakan» from 1.73426 meters 
+07:06:30 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.1, 2461.9, 5.7>) is unconscious
+07:06:33 | Player "[BR] Kirya Vafeln'ii" (DEAD) (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4492.0, 2462, 5.7>) is choosing to respawn
+07:06:36 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<13043.6, 7836.4, 5.7>) is connected
+07:06:39 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<5010, 2440, 9.7>) performed EmoteSuicide with TF_AN94M
+07:06:43 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4477, 2467, 5.9>) performed EmoteSitA
+07:06:44 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<5010, 2440, 9.7>) committed suicide
+07:06:44 | Player "[BR] Kirya Vafeln'ii" (id=LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= pos=<4477.0, 2467.0, 6.0>) has been disconnected
+07:07:12 | Player "[pd] kick" (id=OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= pos=<5010.0, 2440.0, 9.7>) has been disconnected

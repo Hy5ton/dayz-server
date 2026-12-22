@@ -1,0 +1,26 @@
+{
+    "rows": [
+        {
+            "uid": "LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk=",
+            "nick": "[BR] Kirya Vafeln'ii",
+            "kills": 2,
+            "deaths": 4,
+            "tk": 0,
+            "zoneDeaths": 0,
+            "games": 8,
+            "wins": 3,
+            "draws": 0
+        },
+        {
+            "uid": "OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4=",
+            "nick": "[pd] kick",
+            "kills": 4,
+            "deaths": 3,
+            "tk": 0,
+            "zoneDeaths": 1,
+            "games": 8,
+            "wins": 5,
+            "draws": 0
+        }
+    ]
+}

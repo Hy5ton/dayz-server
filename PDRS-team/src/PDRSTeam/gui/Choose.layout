@@ -1,0 +1,637 @@
+PanelWidgetClass BTChoice {
+ position 0 0
+ size 1 1
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 0
+ color 0.01 0.02 0.025 0.68
+ style rover_sim_colorable
+ priority 910
+ {
+PanelWidgetClass Board {
+ position 0 0
+ size 780 528
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.05 0.067 0.079 0.99
+ style rover_sim_colorable
+ halign center_ref
+ valign center_ref
+ scaled 1
+ {
+TextWidgetClass Kicker {
+ position 30 14
+ size 380 28
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "PDRS-team    /    TVT     0.5"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.93 0.78 0.49 1
+ "exact text" 1
+ "exact text size" 15
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Heading {
+ position 28 40
+ size 705 48
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "Выбери команду"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 34
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Hint {
+ position 30 84
+ size 720 26
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "Команда закрепляется за тобой до перезапуска сервера."
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.66 0.72 0.74 1
+ "exact text" 1
+ "exact text size" 17
+ "text halign" left
+ "text valign" center
+}
+PanelWidgetClass RedCard {
+ position 30 122
+ size 352 348
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.105 0.133 0.15 1
+ style rover_sim_colorable
+ 
+ {
+PanelWidgetClass RedBar {
+ position 0 0
+ size 352 4
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.68 0.21 0.17 1
+ style rover_sim_colorable
+ 
+}
+TextWidgetClass RedTitle {
+ position 20 13
+ size 250 42
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "КРАСНЫЕ"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 1 0.53 0.47 1
+ "exact text" 1
+ "exact text size" 25
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass RedCount {
+ position 264 13
+ size 66 42
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "0"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 1 0.53 0.47 1
+ "exact text" 1
+ "exact text size" 24
+ "text halign" right
+ "text valign" center
+}
+PanelWidgetClass RedRule {
+ position 20 59
+ size 312 1
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.22 0.26 0.28 1
+ style rover_sim_colorable
+ 
+}
+TextWidgetClass Red0 {
+ position 20 68
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red1 {
+ position 20 89
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red2 {
+ position 20 110
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red3 {
+ position 20 131
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red4 {
+ position 20 152
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red5 {
+ position 20 173
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red6 {
+ position 20 194
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red7 {
+ position 20 215
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red8 {
+ position 20 236
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Red9 {
+ position 20 257
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+PanelWidgetClass RedBtnBg {
+ position 18 289
+ size 316 43
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.68 0.21 0.17 1
+ style rover_sim_colorable
+ 
+ {
+ButtonWidgetClass RedBtn {
+ position 0 0
+ size 316 43
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ style EmptyHighlight
+ text "ВСТУПИТЬ"
+ text_proportion 0.43
+ font "gui/fonts/sdf_MetronBook24"
+}
+ }
+}
+ }
+}
+PanelWidgetClass BlueCard {
+ position 398 122
+ size 352 348
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.105 0.133 0.15 1
+ style rover_sim_colorable
+ 
+ {
+PanelWidgetClass BlueBar {
+ position 0 0
+ size 352 4
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.13 0.4 0.68 1
+ style rover_sim_colorable
+ 
+}
+TextWidgetClass BlueTitle {
+ position 20 13
+ size 250 42
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "СИНИЕ"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.43 0.76 1 1
+ "exact text" 1
+ "exact text size" 25
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass BlueCount {
+ position 264 13
+ size 66 42
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text "0"
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.43 0.76 1 1
+ "exact text" 1
+ "exact text size" 24
+ "text halign" right
+ "text valign" center
+}
+PanelWidgetClass BlueRule {
+ position 20 59
+ size 312 1
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.22 0.26 0.28 1
+ style rover_sim_colorable
+ 
+}
+TextWidgetClass Blue0 {
+ position 20 68
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue1 {
+ position 20 89
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue2 {
+ position 20 110
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue3 {
+ position 20 131
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue4 {
+ position 20 152
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue5 {
+ position 20 173
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue6 {
+ position 20 194
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue7 {
+ position 20 215
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue8 {
+ position 20 236
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+TextWidgetClass Blue9 {
+ position 20 257
+ size 312 21
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.94 0.96 0.96 1
+ "exact text" 1
+ "exact text size" 16
+ "text halign" left
+ "text valign" center
+}
+PanelWidgetClass BlueBtnBg {
+ position 18 289
+ size 316 43
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ color 0.13 0.4 0.68 1
+ style rover_sim_colorable
+ 
+ {
+ButtonWidgetClass BlueBtn {
+ position 0 0
+ size 316 43
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ style EmptyHighlight
+ text "ВСТУПИТЬ"
+ text_proportion 0.43
+ font "gui/fonts/sdf_MetronBook24"
+}
+ }
+}
+ }
+}
+ButtonWidgetClass PauseBtn {
+ position 550 12
+ size 200 34
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ style EmptyHighlight
+ text "ESC   /   Меню игры"
+ text_proportion 0.48
+ font "gui/fonts/sdf_MetronBook24"
+}
+TextWidgetClass Status {
+ position 30 480
+ size 720 35
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ clipchildren 1
+ text ""
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.66 0.72 0.74 1
+ "exact text" 1
+ "exact text size" 17
+ "text halign" left
+ "text valign" center
+}
+ }
+}
+ }
+}
+

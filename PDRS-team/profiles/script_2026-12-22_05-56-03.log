@@ -1,0 +1,30 @@
+---------------------------------------------
+Log C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\profiles\script_2026-12-22_05-56-03.log started at 2026-12-22 05:56:48 (2026-12-22 13:56:48 UTC)
+
+05:56:48.156 SCRIPT       : Module: GameLib; loaded 13x files; 13x classes; used 7/2097 kB (0%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,sakhal,nasdara,PDRSTeam,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: dd77776f
+05:56:48.438 SCRIPT       : Registered 314 temporary action enum(s), UAN==314
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableCrouchCameraHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,241": Method not linked 'HumanInputController.DisableCrouchCameratHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,240": Method not linked 'HumanInputController.DisableErectCameratHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableErectHorizontalRotation'
+05:56:52.147 SCRIPT       : Module: Game; loaded 440x files; 1486x classes; used 4117/33554 kB (12%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,sakhal,nasdara,PDRSTeam,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: 85e780b6
+05:56:52.166 SCRIPT       : ... Backlit Effects Enabled
+05:56:54.234 SCRIPT    (W): @"scripts/4_World/entities/vehicles/boatscript.c,710": 'CheckContactCache' is obsolete: Contact damage is processed natively, kept for backward compatibility
+05:56:58.278 SCRIPT    (W): @"scripts/4_World/entities/building/underground/entrance/land_underground_entrance.c,149": 'UpdatePathgraphDoorByAnimationSourceName' is obsolete: 1.30: Use UpdatePathgraphEntityState
+05:56:59.031 SCRIPT       : Module: World; loaded 2326x files; 6203x classes; used 9678/33554 kB (28%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,sakhal,nasdara,PDRSTeam,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: 49b3c282
+05:58:43.947  SCRIPT       : Module: Mission; loaded 221x files; 475x classes; used 3193/33554 kB (9%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,sakhal,nasdara,PDRSTeam,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION,ENABLE_CAROUSEL"; CRC32: a575f66e
+05:58:44.383  SCRIPT       : [TVT] 0.5 join handler registered
+05:58:44.444  SCRIPT       : [TVT] 20 clear pads, first <4477.000000, 6.144662, 2467.000000> radius steps 3
+05:58:44.754  SCRIPT       : [TVT] 20 clear pads, first <5010.000000, 9.700000, 2440.000000> radius steps 2
+05:58:44.754  SCRIPT       : [TVT] admins 1 players 0
+05:58:44.754  SCRIPT       : [TVT] loaded 6 weapons
+06:03:09.711  SCRIPT       : [TVT] joined team 2
+06:03:10.335 SCRIPT       : [TVT] kit SCARL mag=Mag_CMAG_30Rnd<0x0000016557F6EC60> Mag_CMAG_30Rnd:35 tundra=4
+06:03:10.335 SCRIPT       : [TVT] deployed team 2 slot 0
+06:03:10.335 SCRIPT       : [TVT] До старта 30 сек.
+06:03:40.121 SCRIPT       : [TVT] Тренировка без очков. Ждём соперников.
+06:04:53.179  SCRIPT       : [Logout]: New player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= with logout time 15
+06:05:05.296 SCRIPT       : [TVT] cleanup: items 0 bodies 0
+06:05:08.155 SCRIPT       : [Logout]: Player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= finished
+06:05:08.188 SCRIPT       : [WeaponFSM::ValidateAndRepairHelper] :: [INFO] :: [wpnfsm] ValidateAndRepair Attempting to repair: SCARL:31 - MagazineRepair - RBL_CLO_BU1_MA1<0x000001649D4E37F0> - state: 1 != weapon: 0
+06:11:36.706  SCRIPT       : ~DayZGame()

@@ -1,0 +1,1725 @@
+{
+  "red": [
+    {
+      "name": "Ратник",
+      "jacket": "TF_6sh122Jacket_Spring",
+      "pants": "TF_6sh122Pants_Spring",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "TF_6B47HelmetCover_EMR",
+      "vest": "TF_6B43Vest_6sh112_EMR",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_EMR",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_AN94M",
+        "magazine": "TF_Mag_AK74_Plastic30Rnd",
+        "ammo": "Ammo_545x39",
+        "parts": [
+          "TF_AN94_PlasticBttstck"
+        ],
+        "optics": [
+          "TF_PK122_ValdayOptic"
+        ],
+        "extras": [
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK74_60Rnd",
+          "TF_Mag_AK74_45Rnd",
+          "Mag_AK74_45Rnd",
+          "TF_Mag_AK74_Plastic30Rnd",
+          "TF_Mag_AK74_Plum30Rnd",
+          "Mag_AK74_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Winchester70",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "Осень",
+      "jacket": "TF_6sh122Jacket_Autumn",
+      "pants": "TF_6sh122Pants_Autumn",
+      "helmet": "TF_LSHZHelmet_OD",
+      "helmetCover": "",
+      "vest": "TF_6B23_112Vest_GFlora",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_OD",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_AK74M",
+        "magazine": "TF_Mag_AK74_Plastic30Rnd",
+        "ammo": "Ammo_545x39",
+        "parts": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB30B31Hndgrd_RIS"
+        ],
+        "optics": [
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_B33Receiver",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK74_60Rnd",
+          "TF_Mag_AK74_45Rnd",
+          "Mag_AK74_45Rnd",
+          "TF_Mag_AK74_Plastic30Rnd",
+          "TF_Mag_AK74_Plum30Rnd",
+          "Mag_AK74_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_SVCh308",
+        "magazine": "TF_Mag_SVCh308_10Rnd",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x",
+          "TF_ElcanSpecterDROptic_Black"
+        ],
+        "extras": [
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "Разведка",
+      "jacket": "TF_G3CombatShirt_RG",
+      "pants": "TF_G3CombatPants_RG",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_EMR",
+      "vestPouch": "TF_PlateCarrierPouches_EMR",
+      "backpack": "TF_CamelBakBag_Brown",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Brown",
+      "rifle": {
+        "gun": "TF_AK101",
+        "magazine": "TF_Mag_AK101_Plastic30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB30B31Hndgrd_RIS"
+        ],
+        "optics": [
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_B33Receiver",
+          "TF_AFG_RIS_Grip_Black",
+          "TF_RifleSling_Brown"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK101_Plastic30Rnd",
+          "Mag_AK101_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_M14_DMR",
+        "magazine": "TF_Mag_M14_10Rnd",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x",
+          "HuntingOptic"
+        ],
+        "extras": [
+          "TF_M14_Adapter",
+          "TF_RifleSling_Brown"
+        ],
+        "opticBattery": true,
+        "extraMags": 2,
+        "magazines": [
+          "TF_Mag_M14_20Rnd",
+          "TF_Mag_M14_10Rnd"
+        ],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АК-105",
+      "jacket": "TF_6sh122Jacket_Autumn",
+      "pants": "TF_6sh122Pants_Autumn",
+      "helmet": "TF_LSHZHelmet_OD",
+      "helmetCover": "",
+      "vest": "TF_6B23_112Vest_GFlora",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_OD",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_AK105",
+        "magazine": "TF_Mag_AK74_Plastic30Rnd",
+        "ammo": "Ammo_545x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB10MB19Hndgrd_RIS",
+          "TF_AK_B33Receiver",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK74_60Rnd",
+          "TF_Mag_AK74_45Rnd",
+          "Mag_AK74_45Rnd",
+          "TF_Mag_AK74_Plastic30Rnd",
+          "TF_Mag_AK74_Plum30Rnd",
+          "Mag_AK74_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Mosin9130",
+        "magazine": "",
+        "ammo": "Ammo_762x54",
+        "parts": [],
+        "optics": [
+          "PUScopeOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АКМ",
+      "jacket": "TF_6sh122Jacket_Spring",
+      "pants": "TF_6sh122Pants_Spring",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "TF_6B47HelmetCover_EMR",
+      "vest": "TF_6B43Vest_6sh112_EMR",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_EMR",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_AKM",
+        "magazine": "TF_Mag_AKM_30Rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_MagpulZhukovBttstck",
+          "TF_AK_ZenitB30B31Hndgrd_RIS",
+          "TF_AK_B33Receiver",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_AKM_Drum75Rnd",
+          "TF_Mag_AKM_Bakelit40Rnd",
+          "TF_Mag_AKM_Steel40Rnd",
+          "TF_Mag_AKM_Plastic30Rnd",
+          "TF_Mag_AKM_30Rnd",
+          "Mag_AKM_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "CZ550",
+        "magazine": "Mag_CZ550_10Rnd",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 2,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АК-103",
+      "jacket": "TF_G3CombatShirt_RG",
+      "pants": "TF_G3CombatPants_RG",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_EMR",
+      "vestPouch": "TF_PlateCarrierPouches_EMR",
+      "backpack": "TF_CamelBakBag_Brown",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Brown",
+      "rifle": {
+        "gun": "TF_AK103",
+        "magazine": "TF_Mag_AKM_30Rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB30B31Hndgrd_RIS",
+          "TF_AK_B33Receiver",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_AKM_Drum75Rnd",
+          "TF_Mag_AKM_Bakelit40Rnd",
+          "TF_Mag_AKM_Steel40Rnd",
+          "TF_Mag_AKM_Plastic30Rnd",
+          "TF_Mag_AKM_30Rnd",
+          "Mag_AKM_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_M24",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x"
+        ],
+        "extras": [],
+        "opticBattery": true,
+        "extraMags": 2,
+        "magazines": [],
+        "muzzles": [
+          "TF_MAR10_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": true
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АКС-74У",
+      "jacket": "TF_6sh122Jacket_Autumn",
+      "pants": "TF_6sh122Pants_Autumn",
+      "helmet": "TF_LSHZHelmet_OD",
+      "helmetCover": "",
+      "vest": "TF_6B23_112Vest_GFlora",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_OD",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_AKS74U",
+        "magazine": "TF_Mag_AK74_Plastic30Rnd",
+        "ammo": "Ammo_545x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AKS74U_CAAHndgrd_RIS",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK74_60Rnd",
+          "TF_Mag_AK74_45Rnd",
+          "Mag_AK74_45Rnd",
+          "TF_Mag_AK74_Plastic30Rnd",
+          "TF_Mag_AK74_Plum30Rnd",
+          "Mag_AK74_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "CZ527",
+        "magazine": "Mag_CZ527_5rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АН-94",
+      "jacket": "TF_6sh122Jacket_Spring",
+      "pants": "TF_6sh122Pants_Spring",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "TF_6B47HelmetCover_EMR",
+      "vest": "TF_6B43Vest_6sh112_EMR",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_EMR",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_AN94",
+        "magazine": "TF_Mag_AK74_Plastic30Rnd",
+        "ammo": "Ammo_545x39",
+        "parts": [],
+        "optics": [
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AN94_PlasticBttstck",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK74_60Rnd",
+          "TF_Mag_AK74_45Rnd",
+          "Mag_AK74_45Rnd",
+          "TF_Mag_AK74_Plastic30Rnd",
+          "TF_Mag_AK74_Plum30Rnd",
+          "Mag_AK74_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Scout",
+        "magazine": "Mag_Scout_5Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "ACOGOptic_6x",
+          "ACOGOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black"
+        ],
+        "extras": [],
+        "opticBattery": true,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АК-102",
+      "jacket": "TF_G3CombatShirt_RG",
+      "pants": "TF_G3CombatPants_RG",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_EMR",
+      "vestPouch": "TF_PlateCarrierPouches_EMR",
+      "backpack": "TF_CamelBakBag_Brown",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Brown",
+      "rifle": {
+        "gun": "TF_AK102",
+        "magazine": "TF_Mag_AK101_Plastic30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB10MB19Hndgrd_RIS",
+          "TF_AK_B33Receiver",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_AK101_Plastic30Rnd",
+          "Mag_AK101_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_MAR10",
+        "magazine": "TF_Mag_MAR10_10Rnd",
+        "ammo": "TF_Ammo_338LM",
+        "parts": [],
+        "optics": [
+          "HuntingOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x",
+          "TF_ElcanSpecterDROptic_Black"
+        ],
+        "extras": [
+          "TF_M4_B5PrecisionBttstck",
+          "TF_Atlas_Bipod",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "TF_MAR10_Suppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "АК-104",
+      "jacket": "TF_6sh122Jacket_Autumn",
+      "pants": "TF_6sh122Pants_Autumn",
+      "helmet": "TF_LSHZHelmet_OD",
+      "helmetCover": "",
+      "vest": "TF_6B23_112Vest_GFlora",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_OD",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_AK104",
+        "magazine": "TF_Mag_AKM_30Rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_PK122_ValdayOptic",
+          "PSO1Optic"
+        ],
+        "extras": [
+          "TF_AK_Zenit_PT1Bttstck",
+          "TF_AK_ZenitB10MB19Hndgrd_RIS",
+          "TF_AK_B33Receiver",
+          "TF_AK_ZenitRK3PistolGrip",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_OD"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_AKM_Drum75Rnd",
+          "TF_Mag_AKM_Bakelit40Rnd",
+          "TF_Mag_AKM_Steel40Rnd",
+          "TF_Mag_AKM_Plastic30Rnd",
+          "TF_Mag_AKM_30Rnd",
+          "Mag_AKM_30Rnd"
+        ],
+        "muzzles": [
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_AK_ZenitDTK1Compensator",
+          "TF_AK_6p20Compensator"
+        ],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Winchester70",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "ПКП",
+      "jacket": "TF_6sh122Jacket_Spring",
+      "pants": "TF_6sh122Pants_Spring",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "TF_6B47HelmetCover_EMR",
+      "vest": "TF_6B43Vest_6sh112_EMR",
+      "vestPouch": "",
+      "backpack": "AliceBag_Green",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_PKP",
+        "magazine": "TF_Mag_PKM_100Rnd",
+        "ammo": "Ammo_762x54",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black"
+        ],
+        "extras": [
+          "TF_PKP_PlasticBttstck",
+          "TF_PKP_CNCC46Hndgrd_RIS",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_Harris_Bipod",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_PKM_100Rnd"
+        ],
+        "muzzles": [
+          "TF_AEK999_Suppressor",
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_PKM_6ch43Compensator",
+          "TF_PKM_6ch63Compensator",
+          "TF_PKM_6ch76Compensator",
+          "TF_PKM_SAICompensator"
+        ],
+        "spareMags": 2,
+        "autoMagazine": false
+      },
+      "singleWeapon": true,
+      "manualOnly": true
+    },
+    {
+      "name": "Админ",
+      "jacket": "TF_G3CombatShirt_RG",
+      "pants": "TF_G3CombatPants_RG",
+      "helmet": "TF_6B47Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_EMR",
+      "vestPouch": "TF_PlateCarrierPouches_EMR",
+      "backpack": "AliceBag_Green",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Brown",
+      "rifle": {
+        "gun": "TF_SWORD_Mk18_Mjolnir",
+        "magazine": "TF_Mag_SWORD_Mk18_10Rnd",
+        "ammo": "",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black"
+        ],
+        "extras": [
+          "TF_M4_B5PrecisionBttstck",
+          "TF_AR10_KACHndgrd_RIS",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_Atlas_Bipod",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_SWORD_Mk18_10Rnd"
+        ],
+        "muzzles": [
+          "TF_MAR10_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 4,
+        "autoMagazine": false
+      },
+      "singleWeapon": true,
+      "manualOnly": true
+    }
+  ],
+  "blue": [
+    {
+      "name": "Multicam",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_MC",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_Coyote",
+      "vestPouch": "TF_PlateCarrierPouches_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Beige",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SCAR_L_Black",
+        "magazine": "TF_Mag_M4_STANAG_30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [
+          "TF_SCAR_StndBttstck_Black",
+          "TF_SCAR_StndHndgrd"
+        ],
+        "optics": [
+          "TF_EOTechXPSOpticUp_Black"
+        ],
+        "extras": [
+          "TF_AFG_RIS_Grip_Black",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Winchester70",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "Woodland",
+      "jacket": "TF_G3CombatShirt_WD",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "TF_MICH2000HelmetCover_Woodland",
+      "vest": "TF_JPCVest_MC",
+      "vestPouch": "TF_JPCMag3Pouch_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_M4A1",
+        "magazine": "TF_Mag_M4_PMAG30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [
+          "TF_M4CraneBttstck",
+          "TF_M4_DD12Hndgrd_RIS_FDE",
+          "TF_M4_MIADPistolGrip_FDE"
+        ],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_EOTechXPSOpticUp_Black",
+          "ACOGOptic"
+        ],
+        "extras": [
+          "TF_RVG_RIS_Grip_FDE",
+          "TF_RifleSling_Brown"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_SCAR_20_FDE",
+        "magazine": "TF_Mag_SCAR_H_20Rnd_FDE",
+        "ammo": "Ammo_308Win",
+        "parts": [
+          "TF_SCAR_Mk20Bttstck_FDE"
+        ],
+        "optics": [
+          "TF_ElcanSpecterDR_6xOptic_FDE",
+          "ACOGOptic_6x",
+          "TF_ElcanSpecterDROptic_FDE"
+        ],
+        "extras": [
+          "TF_AFG_RIS_Grip_FDE",
+          "TF_RifleSling_Brown",
+          "TF_Atlas_Bipod",
+          "UniversalLight"
+        ],
+        "opticBattery": true,
+        "extraMags": 1,
+        "magazines": [
+          "TF_Mag_SCAR_H_Drum50Rnd",
+          "TF_Mag_SCAR_H_30Rnd_Black",
+          "TF_Mag_SCAR_H_30Rnd_FDE",
+          "TF_Mag_SCAR_H_PMAG25Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_FDE"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "CQC",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet_Black",
+      "helmetCover": "",
+      "vest": "TF_IMTVVest",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_Black",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SCAR_L_CQC_FDE",
+        "magazine": "TF_Mag_M4_STANAG_30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [
+          "TF_SCAR_StndBttstck_FDE",
+          "TF_SCAR_StndHndgrd"
+        ],
+        "optics": [
+          "TF_EOTechXPSOpticUp_Black",
+          "TF_ElcanSpecterDROptic_FDE"
+        ],
+        "extras": [
+          "TF_RVG_RIS_Grip_FDE",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_SR25",
+        "magazine": "TF_Mag_SR25_20Rnd",
+        "ammo": "Ammo_308Win",
+        "parts": [
+          "TF_AR10_KACHndgrd_RIS",
+          "TF_M4_B5PrecisionBttstck",
+          "TF_M4_MIADPistolGrip_FDE"
+        ],
+        "optics": [
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x"
+        ],
+        "extras": [
+          "TF_AFG_RIS_Grip_Black",
+          "TF_RifleSling_Black",
+          "TF_Harris_Bipod"
+        ],
+        "opticBattery": true,
+        "extraMags": 1,
+        "magazines": [
+          "TF_Mag_SR25_20Rnd"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "M4 CQBR",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet_Black",
+      "helmetCover": "",
+      "vest": "TF_IMTVVest",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_Black",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_M4A1_CQBR",
+        "magazine": "TF_Mag_M4_STANAG_30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_EOTechXPSOpticUp_Black",
+          "ACOGOptic"
+        ],
+        "extras": [
+          "TF_M4CraneBttstck",
+          "TF_M4_DD9Hndgrd_RIS_FDE",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_FDE",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Scout",
+        "magazine": "Mag_Scout_5Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "ACOGOptic_6x",
+          "ACOGOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black"
+        ],
+        "extras": [],
+        "opticBattery": true,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "SCAR-H",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_MC",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_Coyote",
+      "vestPouch": "TF_PlateCarrierPouches_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Beige",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SCAR_H_Black",
+        "magazine": "TF_Mag_SCAR_H_20Rnd_Black",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_ElcanSpecterDROptic_FDE",
+          "TF_EOTechXPSOpticUp_Black"
+        ],
+        "extras": [
+          "TF_SCAR_StndBttstck_Black",
+          "TF_SCAR_MREXHndgrd_Black",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_SCAR_H_Drum50Rnd",
+          "TF_Mag_SCAR_H_30Rnd_Black",
+          "TF_Mag_SCAR_H_30Rnd_FDE",
+          "TF_Mag_SCAR_H_PMAG25Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_FDE"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "CZ550",
+        "magazine": "Mag_CZ550_10Rnd",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 2,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "M16A4",
+      "jacket": "TF_G3CombatShirt_WD",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "TF_MICH2000HelmetCover_Woodland",
+      "vest": "TF_JPCVest_MC",
+      "vestPouch": "TF_JPCMag3Pouch_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_M16A4",
+        "magazine": "TF_Mag_M4_STANAG_30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_EOTechXPSOpticUp_Black",
+          "ACOGOptic"
+        ],
+        "extras": [
+          "TF_M16_Bttstck",
+          "TF_M16_KACHndgrd_RIS",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_FDE",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_M24",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x"
+        ],
+        "extras": [],
+        "opticBattery": true,
+        "extraMags": 2,
+        "magazines": [],
+        "muzzles": [
+          "TF_MAR10_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": true
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "Mk47",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet_Black",
+      "helmetCover": "",
+      "vest": "TF_IMTVVest",
+      "vestPouch": "",
+      "backpack": "TF_CamelBakBag_Black",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_MK47",
+        "magazine": "TF_Mag_AKM_30Rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_EOTechXPSOpticUp_Black",
+          "ACOGOptic"
+        ],
+        "extras": [
+          "TF_M4CraneBttstck",
+          "TF_M4_DD12Hndgrd_RIS_FDE",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_FDE",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_AKM_Drum75Rnd",
+          "TF_Mag_AKM_Bakelit40Rnd",
+          "TF_Mag_AKM_Steel40Rnd",
+          "TF_Mag_AKM_Plastic30Rnd",
+          "TF_Mag_AKM_30Rnd",
+          "Mag_AKM_30Rnd"
+        ],
+        "muzzles": [
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Winchester70",
+        "magazine": "",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "SCAR-H CQC",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_MC",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_Coyote",
+      "vestPouch": "TF_PlateCarrierPouches_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Beige",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SCAR_H_CQC_FDE",
+        "magazine": "TF_Mag_SCAR_H_20Rnd_FDE",
+        "ammo": "Ammo_308Win",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_ElcanSpecterDROptic_FDE",
+          "TF_EOTechXPSOpticUp_Black"
+        ],
+        "extras": [
+          "TF_SCAR_StndBttstck_FDE",
+          "TF_SCAR_StndHndgrd",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_SCAR_H_Drum50Rnd",
+          "TF_Mag_SCAR_H_30Rnd_Black",
+          "TF_Mag_SCAR_H_30Rnd_FDE",
+          "TF_Mag_SCAR_H_PMAG25Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_Black",
+          "TF_Mag_SCAR_H_20Rnd_FDE"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "TF_MAR10",
+        "magazine": "TF_Mag_MAR10_10Rnd",
+        "ammo": "TF_Ammo_338LM",
+        "parts": [],
+        "optics": [
+          "HuntingOptic",
+          "TF_ElcanSpecterDR_6xOptic_Black",
+          "ACOGOptic_6x",
+          "TF_ElcanSpecterDROptic_Black"
+        ],
+        "extras": [
+          "TF_M4_B5PrecisionBttstck",
+          "TF_Atlas_Bipod",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "TF_MAR10_Suppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "Mk47 CQBR",
+      "jacket": "TF_G3CombatShirt_WD",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "TF_MICH2000HelmetCover_Woodland",
+      "vest": "TF_JPCVest_MC",
+      "vestPouch": "TF_JPCMag3Pouch_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Green",
+      "boots": "CombatBoots_Green",
+      "rifle": {
+        "gun": "TF_MK47_CQBR",
+        "magazine": "TF_Mag_AKM_30Rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_EOTechXPSOpticUp_Black",
+          "ACOGOptic"
+        ],
+        "extras": [
+          "TF_M4CraneBttstck",
+          "TF_M4_DD9Hndgrd_RIS_FDE",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_FDE",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_AKM_Drum75Rnd",
+          "TF_Mag_AKM_Bakelit40Rnd",
+          "TF_Mag_AKM_Steel40Rnd",
+          "TF_Mag_AKM_Plastic30Rnd",
+          "TF_Mag_AKM_30Rnd",
+          "Mag_AKM_30Rnd"
+        ],
+        "muzzles": [
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "CZ527",
+        "magazine": "Mag_CZ527_5rnd",
+        "ammo": "Ammo_762x39",
+        "parts": [],
+        "optics": [
+          "HuntingOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 3,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "SCAR-L FDE",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_MC",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_Coyote",
+      "vestPouch": "TF_PlateCarrierPouches_Coyote",
+      "backpack": "TF_CamelBakBag_Tan",
+      "gloves": "TacticalGloves_Beige",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SCAR_L_FDE",
+        "magazine": "TF_Mag_M4_STANAG_30Rnd",
+        "ammo": "Ammo_556x45",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black",
+          "TF_ElcanSpecterDROptic_FDE",
+          "TF_EOTechXPSOpticUp_Black"
+        ],
+        "extras": [
+          "TF_SCAR_StndBttstck_FDE",
+          "TF_SCAR_MREXHndgrd_FDE",
+          "TF_RVG_RIS_Grip_Black",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "Mag_STANAG_60Rnd",
+          "Mag_STANAGCoupled_30Rnd",
+          "TF_Mag_M4_PMAG40Rnd",
+          "Mag_CMAG_40Rnd",
+          "TF_Mag_M4_STANAG_30Rnd",
+          "Mag_STANAG_30Rnd",
+          "TF_Mag_M4_PMAG30Rnd"
+        ],
+        "muzzles": [
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "M4_Suppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "sniper": {
+        "gun": "Mosin9130",
+        "magazine": "",
+        "ammo": "Ammo_762x54",
+        "parts": [],
+        "optics": [
+          "PUScopeOptic"
+        ],
+        "extras": [],
+        "opticBattery": false,
+        "extraMags": 0,
+        "magazines": [],
+        "muzzles": [
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 0,
+        "autoMagazine": false
+      },
+      "singleWeapon": false,
+      "manualOnly": false
+    },
+    {
+      "name": "ПКП",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_MC",
+      "helmet": "TF_MICH2000Helmet",
+      "helmetCover": "",
+      "vest": "TF_PlateCarrierVest_Coyote",
+      "vestPouch": "TF_PlateCarrierPouches_Coyote",
+      "backpack": "AliceBag_Black",
+      "gloves": "TacticalGloves_Beige",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_PKP",
+        "magazine": "TF_Mag_PKM_100Rnd",
+        "ammo": "Ammo_762x54",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black"
+        ],
+        "extras": [
+          "TF_PKP_PlasticBttstck",
+          "TF_PKP_CNCC46Hndgrd_RIS",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_Harris_Bipod",
+          "UniversalLight",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_PKM_100Rnd"
+        ],
+        "muzzles": [
+          "TF_AEK999_Suppressor",
+          "TF_AK_Rotor43Suppressor",
+          "TF_AK_PBS1Suppressor",
+          "AK_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [
+          "TF_PKM_6ch43Compensator",
+          "TF_PKM_6ch63Compensator",
+          "TF_PKM_6ch76Compensator",
+          "TF_PKM_SAICompensator"
+        ],
+        "spareMags": 2,
+        "autoMagazine": false
+      },
+      "singleWeapon": true,
+      "manualOnly": true
+    },
+    {
+      "name": "Админ",
+      "jacket": "TF_G3CombatShirt_MC",
+      "pants": "TF_G3CombatPants_WD",
+      "helmet": "TF_MICH2000Helmet_Black",
+      "helmetCover": "",
+      "vest": "TF_IMTVVest",
+      "vestPouch": "",
+      "backpack": "AliceBag_Black",
+      "gloves": "TacticalGloves_Black",
+      "boots": "CombatBoots_Black",
+      "rifle": {
+        "gun": "TF_SWORD_Mk18_Mjolnir",
+        "magazine": "TF_Mag_SWORD_Mk18_10Rnd",
+        "ammo": "",
+        "parts": [],
+        "optics": [
+          "TF_HAMROptic_Black"
+        ],
+        "extras": [
+          "TF_M4_B5PrecisionBttstck",
+          "TF_AR10_KACHndgrd_RIS",
+          "TF_M4_MIADPistolGrip_FDE",
+          "TF_RVG_RIS_Grip_Black",
+          "TF_Atlas_Bipod",
+          "TF_RifleSling_Black"
+        ],
+        "opticBattery": true,
+        "extraMags": 0,
+        "magazines": [
+          "TF_Mag_SWORD_Mk18_10Rnd"
+        ],
+        "muzzles": [
+          "TF_MAR10_Suppressor",
+          "TF_SCAR_Suppressor_Black",
+          "TF_M4_SOCOMSuppressor",
+          "ImprovisedSuppressor"
+        ],
+        "muzzleFallbacks": [],
+        "spareMags": 4,
+        "autoMagazine": false
+      },
+      "singleWeapon": true,
+      "manualOnly": true
+    }
+  ],
+  "medical": [
+    {
+      "className": "BandageDressing",
+      "count": 3
+    },
+    {
+      "className": "Morphine",
+      "count": 1
+    },
+    {
+      "className": "Epinephrine",
+      "count": 1
+    },
+    {
+      "className": "SalineBagIV",
+      "count": 1
+    },
+    {
+      "className": "Splint",
+      "count": 1
+    },
+    {
+      "className": "PainkillerTablets",
+      "count": 1
+    },
+    {
+      "className": "TetracyclineAntibiotics",
+      "count": 1
+    },
+    {
+      "className": "IodineTincture",
+      "count": 1
+    }
+  ],
+  "redCargoFallback": "AliceBag_Green",
+  "blueCargoFallback": "AliceBag_Black"
+}

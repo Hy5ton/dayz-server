@@ -1,0 +1,106 @@
+---------------------------------------------
+Log C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\profiles\script_2026-12-22_06-54-08.log started at 2026-12-22 06:54:22 (2026-12-22 14:54:22 UTC)
+
+06:54:22.809 SCRIPT       : Module: GameLib; loaded 13x files; 13x classes; used 7/2097 kB (0%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,armor_a,sakhal,nasdara,grenades_a,optic_a,PDRSTeam,script_a,weapon_a,weapon_b,weapon_c,clothing_a,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: dd77776f
+06:54:22.895 SCRIPT       : Registered 317 temporary action enum(s), UAN==317
+06:54:25.220 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableCrouchCameraHorizontalRotation'
+06:54:25.220 SCRIPT    (W): @"scripts/3_Game/human.c,241": Method not linked 'HumanInputController.DisableCrouchCameratHorizontalRotation'
+06:54:25.220 SCRIPT    (W): @"scripts/3_Game/human.c,240": Method not linked 'HumanInputController.DisableErectCameratHorizontalRotation'
+06:54:25.220 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableErectHorizontalRotation'
+06:54:25.220 SCRIPT       : Module: Game; loaded 445x files; 1493x classes; used 4124/33554 kB (12%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,armor_a,sakhal,nasdara,grenades_a,optic_a,PDRSTeam,script_a,weapon_a,weapon_b,weapon_c,clothing_a,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: e6b8a869
+06:54:25.233 SCRIPT       : ... Backlit Effects Enabled
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/attachments/optics/tf_actionflipoptic.c,16": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/attachments/optics/tf_actionflipoptic.c,74": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/attachments/optics/tf_actionflipoptic.c,131": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,5": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,13": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,15": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,17": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,46": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,54": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,56": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,58": FIX-ME: Missing function scope
+06:54:26.699 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/bipod/tf_bipodactions.c,99": FIX-ME: Missing function scope
+06:54:26.798 SCRIPT    (W): @"scripts/4_World/entities/vehicles/boatscript.c,710": 'CheckContactCache' is obsolete: Contact damage is processed natively, kept for backward compatibility
+06:54:26.923 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/firearms/mk47.c,144": 'CanDisplayAttachmentSlot#83455' is obsolete: 1.30: Use CanDisplayAttachmentSlot( int slot_id ) instead
+06:54:27.056 SCRIPT    (W): @"script_a/Scripts/4_World/weapons/firearms/sr25.c,162": 'CanDisplayAttachmentSlot#83455' is obsolete: 1.30: Use CanDisplayAttachmentSlot( int slot_id ) instead
+06:54:28.437 SCRIPT    (W): @"scripts/4_World/entities/building/underground/entrance/land_underground_entrance.c,149": 'UpdatePathgraphDoorByAnimationSourceName' is obsolete: 1.30: Use UpdatePathgraphEntityState
+06:54:29.877 SCRIPT       : Module: World; loaded 2452x files; 6654x classes; used 10032/33554 kB (29%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,armor_a,sakhal,nasdara,grenades_a,optic_a,PDRSTeam,script_a,weapon_a,weapon_b,weapon_c,clothing_a,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION"; CRC32: 1edc6cd1
+06:55:41.659  SCRIPT       : Module: Mission; loaded 221x files; 475x classes; used 3192/33554 kB (9%) of static memory; defines: "DAYZ_1_30,SERVER_FOR_WINDOWS,SERVER,PLATFORM_WINDOWS,RELEASE,NO_GUI,NO_GUI_INGAME,armor_a,sakhal,nasdara,grenades_a,optic_a,PDRSTeam,script_a,weapon_a,weapon_b,weapon_c,clothing_a,DayZ,FEATURE_CURSOR,FEATURE_NETWORK_RECONCILIATION,FEATURE_NETWORK_RECONCILATION,ENABLE_CAROUSEL"; CRC32: a575f66e
+06:55:41.873  SCRIPT       : [TVT] 0.5 join handler registered
+06:55:41.889  SCRIPT       : [TVT] 20 clear pads, first <4477.000000, 6.144662, 2467.000000> radius steps 3
+06:55:41.951  SCRIPT       : [TVT] 20 clear pads, first <5010.000000, 9.700000, 2440.000000> radius steps 2
+06:55:41.951  SCRIPT       : [TVT] admins 1 players 2
+06:55:41.951  SCRIPT       : [TVT] Tactical Flava team kits
+06:56:47.148  SCRIPT       : ---- PlayerBase OnStoreLoad SUCCESS ----
+06:56:49.687  SCRIPT       : [TVT] joined team 1
+06:56:50.392 SCRIPT       : [TVT] deployed team 1 slot 0
+06:56:50.392 SCRIPT       : [TVT] До старта 30 сек.
+06:56:51.212 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F3EA91CAB0> TF_Mag_AK74_Plast tundra=4
+06:56:51.212 SCRIPT       : [TVT-SYNC] issued ticket=1 team=0 roots=9
+06:56:53.779  SCRIPT       : [TVT] joined team 2
+06:56:54.394 SCRIPT       : [TVT] deployed team 2 slot 0
+06:56:55.315 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F43762DD30> TF_Mag_M4_STANAG_30 tundra=4
+06:56:55.315 SCRIPT       : [TVT-SYNC] issued ticket=2 team=1 roots=9
+06:57:20.527 SCRIPT       : [TVT] Старт!  Красные 0 : 0 Синие
+06:58:25.654 SCRIPT       : [TVT] 1|РАУНД 1   /   ПОБЕДА КРАСНЫХ|Синие выбыли    •    В живых 1 : 0    •    Счёт 1 : 0
+06:58:26.672 SCRIPT       : [TVT] deployed team 1 slot 0
+06:58:26.672 SCRIPT       : [TVT] До старта 30 сек.
+06:58:27.525 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F4376349F0> TF_Mag_AK74_Plast tundra=4
+06:58:27.525 SCRIPT       : [TVT-SYNC] issued ticket=3 team=0 roots=9
+06:58:37.646 SCRIPT       : [WeaponFSM::ValidateAndRepairHelper] :: [INFO] :: [wpnfsm] ValidateAndRepair Attempting to repair: TF_SCAR_L_Black:92 - MagazineRepair - RBL_CLO_BU1_MA1<0x000001F43D6425F0> - state: 1 != weapon: 0
+06:58:37.646 SCRIPT       : [TVT] cleanup: items 1 bodies 1
+06:58:38.677 SCRIPT       : [TVT] deployed team 2 slot 0
+06:58:39.497 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F43762DD30> TF_Mag_M4_STANAG_30 tundra=4
+06:58:39.497 SCRIPT       : [TVT-SYNC] issued ticket=4 team=1 roots=9
+06:58:56.704 SCRIPT       : [TVT] Старт!  Красные 1 : 0 Синие
+06:59:59.312 SCRIPT       : [TVT] 1|РАУНД 2   /   ПОБЕДА КРАСНЫХ|Синие выбыли    •    В живых 1 : 0    •    Счёт 2 : 0
+07:00:00.338 SCRIPT       : [TVT] deployed team 1 slot 0
+07:00:00.338 SCRIPT       : [TVT] До старта 30 сек.
+07:00:01.141 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F437635300> TF_Mag_AK74_Plast tundra=4
+07:00:01.141 SCRIPT       : [TVT-SYNC] issued ticket=5 team=0 roots=9
+07:00:05.330 SCRIPT       : [TVT] deployed team 2 slot 0
+07:00:06.212 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F437641A60> TF_Mag_M4_STANAG_30 tundra=4
+07:00:06.212 SCRIPT       : [TVT-SYNC] issued ticket=6 team=1 roots=9
+07:00:11.341 SCRIPT       : [TVT] cleanup: items 1 bodies 1
+07:00:30.802 SCRIPT       : [TVT] Старт!  Красные 2 : 0 Синие
+07:01:36.083 SCRIPT       : [TVT] 2|РАУНД 3   /   ПОБЕДА СИНИХ|Красные выбыли    •    В живых 0 : 1    •    Счёт 2 : 1
+07:01:37.080 SCRIPT       : [TVT] deployed team 2 slot 0
+07:01:37.080 SCRIPT       : [TVT] До старта 30 сек.
+07:01:37.892 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F437651820> TF_Mag_M4_STANAG_30 tundra=4
+07:01:37.892 SCRIPT       : [TVT-SYNC] issued ticket=7 team=1 roots=9
+07:01:48.061 SCRIPT       : [WeaponFSM::ValidateAndRepairHelper] :: [INFO] :: [wpnfsm] ValidateAndRepair Attempting to repair: TF_AN94M:188 - MagazineRepair - RBF_CLO_BU1_MA1<0x000001EF04E1F070> - state: 1 != weapon: 0
+07:01:48.061 SCRIPT       : [TVT] cleanup: items 1 bodies 1
+07:01:49.207 SCRIPT       : [TVT] deployed team 1 slot 0
+07:01:50.049 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F43762D420> TF_Mag_AK74_Plast tundra=4
+07:01:50.049 SCRIPT       : [TVT-SYNC] issued ticket=8 team=0 roots=9
+07:02:07.288 SCRIPT       : [TVT] Старт!  Красные 2 : 1 Синие
+07:03:51.309  SCRIPT       : [Logout]: New player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= with logout time 15
+07:03:51.926 SCRIPT       : [TVT] 1|РАУНД 4   /   ПОБЕДА КРАСНЫХ|Синие выбыли    •    В живых 1 : 0    •    Счёт 3 : 1
+07:03:52.923 SCRIPT       : [TVT] deployed team 1 slot 0
+07:03:52.923 SCRIPT       : [TVT] До старта 30 сек.
+07:03:53.762 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F43762DD30> TF_Mag_AK74_Plast tundra=4
+07:03:53.762 SCRIPT       : [TVT-SYNC] issued ticket=9 team=0 roots=9
+07:04:03.933 SCRIPT       : [TVT] cleanup: items 1 bodies 0
+07:04:06.314 SCRIPT       : [Logout]: Player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= finished
+07:04:06.329 SCRIPT       : [WeaponFSM::ValidateAndRepairHelper] :: [INFO] :: [wpnfsm] ValidateAndRepair Attempting to repair: TF_SCAR_L_Black:253 - MagazineRepair - RBL_CLO_BU1_MA1<0x000001F447ADC0A0> - state: 1 != weapon: 0
+07:04:21.407  SCRIPT       : ---- PlayerBase OnStoreLoad SUCCESS ----
+07:04:22.233 SCRIPT       : [TVT] deployed team 2 slot 0
+07:04:22.987 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F43764B470> TF_Mag_M4_STANAG_30 tundra=4
+07:04:22.987 SCRIPT       : [TVT-SYNC] issued ticket=10 team=1 roots=9
+07:04:23.143 SCRIPT       : [TVT] Старт!  Красные 3 : 1 Синие
+07:06:31.014 SCRIPT       : [TVT] 1|РАУНД 5   /   ПОБЕДА КРАСНЫХ|Синие выбыли    •    В живых 1 : 0    •    Счёт 4 : 1
+07:06:32.061 SCRIPT       : [TVT] deployed team 1 slot 0
+07:06:32.061 SCRIPT       : [TVT] До старта 30 сек.
+07:06:32.904 SCRIPT       : [TVT] kit TF_AN94M mag=TF_Mag_AK74_Plastic30Rnd<0x000001F43762A6D0> TF_Mag_AK74_Plast tundra=4
+07:06:32.904 SCRIPT       : [TVT-SYNC] issued ticket=11 team=0 roots=9
+07:06:37.084 SCRIPT       : [TVT] deployed team 2 slot 0
+07:06:37.907 SCRIPT       : [TVT] kit TF_SCAR_L_Black mag=TF_Mag_M4_STANAG_30Rnd<0x000001F43763A490> TF_Mag_M4_STANAG_30 tundra=4
+07:06:37.907 SCRIPT       : [TVT-SYNC] issued ticket=12 team=1 roots=9
+07:06:43.020 SCRIPT       : [TVT] cleanup: items 1 bodies 1
+07:06:43.064  SCRIPT       : [Logout]: New player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= with logout time 15
+07:06:58.076 SCRIPT       : [Logout]: Player LhZxF7_seTDNhabGwupWFXy_BpgwVlJI8nmzNCkDlmk= finished
+07:06:58.076 SCRIPT       : [WeaponFSM::ValidateAndRepairHelper] :: [INFO] :: [wpnfsm] ValidateAndRepair Attempting to repair: TF_SCAR_L_Black:445 - MagazineRepair - RBL_CLO_BU1_MA1<0x000001F45744B270> - state: 1 != weapon: 0
+07:07:02.125 SCRIPT       : [TVT] Тренировка без очков. Ждём соперников.
+07:07:07.180  SCRIPT       : [Logout]: New player OhFjKBuYdt7HKWYIsP0lgWUdBQJRJPgOScgkavMnOu4= with logout time 15
+07:07:15.347  SCRIPT       : ~DayZGame()

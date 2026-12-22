@@ -1,0 +1,454 @@
+---------------------------------------------
+Log C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\profiles\error_2026-12-22_05-56-03.log started at 2026-12-22 05:56:52 (2026-12-22 13:56:52 UTC)
+
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableCrouchCameraHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,241": Method not linked 'HumanInputController.DisableCrouchCameratHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,240": Method not linked 'HumanInputController.DisableErectCameratHorizontalRotation'
+05:56:52.147 SCRIPT    (W): @"scripts/3_Game/human.c,17": Missing script declaration for method 'HumanInputController.DisableErectHorizontalRotation'
+05:56:52.444 ANIMATION (E): Can't load C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\@PDRS-team/Anims/cfg/skeletons.anim.xml
+05:56:52.444 ANIMATION (E): Failed to open file, line 0, column 0
+05:56:52.444 ANIMATION (E): Can't load nasdara/Anims/cfg/skeletons.anim.xml
+05:56:52.444 ANIMATION (E): Failed to open file, line 0, column 0
+05:56:52.444 ANIMATION (E): Can't load sakhal/Anims/cfg/skeletons.anim.xml
+05:56:52.444 ANIMATION (E): Failed to open file, line 0, column 0
+05:56:54.234 SCRIPT    (W): @"scripts/4_World/entities/vehicles/boatscript.c,710": 'CheckContactCache' is obsolete: Contact damage is processed natively, kept for backward compatibility
+05:56:58.278 SCRIPT    (W): @"scripts/4_World/entities/building/underground/entrance/land_underground_entrance.c,149": 'UpdatePathgraphDoorByAnimationSourceName' is obsolete: 1.30: Use UpdatePathgraphEntityState
+05:56:59.026 WORLD        : Create entity type 'Static'
+05:56:59.026  WORLD        : Create entity type 'All'
+05:56:59.026   GUI       (W): String "STR_DN_UNKNOWN" not found (not in localization table)
+05:56:59.031 WORLD        : Create entity type 'Air'
+05:56:59.031  WORLD        : Create entity type 'Transport'
+05:56:59.031   GUI       (W): String "STR_DN_TRANSPORT" not found (not in localization table)
+05:56:59.031  GUI       (W): String "STR_DN_HELICOPTER" not found (not in localization table)
+05:56:59.031 WORLD        : Create entity type 'Car'
+05:56:59.031  GUI       (W): String "STR_DN_CAR" not found (not in localization table)
+05:56:59.031 WORLD        : Create entity type 'Man'
+05:56:59.031  GUI       (W): String "STR_DN_MAN" not found (not in localization table)
+05:56:59.091 WORLD        : Create entity type 'Boat'
+05:56:59.091  GUI       (W): String "STR_DN_BOAT" not found (not in localization table)
+05:56:59.091 WORLD        : Create entity type 'Motorbike'
+05:56:59.091  GUI       (W): String "STR_DN_MOTORBIKE" not found (not in localization table)
+05:56:59.091 WORLD        : Create entity type 'Animal'
+05:56:59.091  GUI       (W): String "STR_DN_ANIMAL" not found (not in localization table)
+05:56:59.091 WORLD        : Create entity type 'Fortress'
+05:56:59.091  GUI       (W): String "STR_DN_BUNKER" not found (not in localization table)
+05:57:00.267 WORLD        : Create entity type 'M79_Base'
+05:57:00.267  AUDIO        : Loading SoundSet 'IZH18_silencerHomeMade_SoundSet'
+05:57:00.267   AUDIO     (E): Sound set 'IZH18_silencerHomeMade_SoundSet' references missing sound shader 'IZH18_Closure_SoundShader'
+05:57:00.357 WORLD        : Create entity type 'LeeEnfield_Base'
+05:57:00.357  RESOURCES    : GetResourceObject @"{547244D924C753A2}/DZ/anims/anm/player/reloads/LeeEnfield/w_enfield_states.anm"
+05:57:00.357   RESOURCES (E): Failed to open
+05:58:16.161 NETWORK      : Network simulation
+05:58:16.161  Loading landscape 'chernarusplus'
+05:58:16.161   WORLD        : Create entity type 'Land_power_pole_conc1_amp'
+05:58:16.161    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASReceiverType'
+05:58:16.425   ENTITY       : Load entity type 'Land_Mil_Barracks5'
+05:58:16.439    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:16.439   WORLD        : Create entity type 'Land_radio_panelpas'
+05:58:16.439    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASBroadcasterType'
+05:58:16.580   ENTITY       : Load entity type 'Land_Prison_Side'
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin6' is missing geometry components for selection 'DoorsTwin6', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin7' is missing geometry components for selection 'DoorsTwin7', check model+config
+05:58:16.580    ENTITY    (W): Door 'DoorsTwin8' is missing geometry components for selection 'DoorsTwin8', check model+config
+05:58:16.818   WORLD        : Create entity type 'Land_power_pole_wood1_amp'
+05:58:16.818    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASReceiverType'
+05:58:16.959   ENTITY       : Load entity type 'Land_Container_1Mo'
+05:58:16.959    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:16.959    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:16.959   ENTITY       : Load entity type 'Land_Workshop3'
+05:58:16.959    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:16.959    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:17.112   WORLD        : Create entity type 'Land_lamp_city1_amp'
+05:58:17.112    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASReceiverType'
+05:58:17.239   ENTITY       : Load entity type 'Land_Workshop1'
+05:58:17.239    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:17.517   ENTITY       : Load entity type 'Land_Wall_Gate_FenG_Big'
+05:58:17.517    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:17.585   ENTITY       : Load entity type 'Land_Wreck_sed01_aban1_white'
+05:58:17.585    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:17.585   ENTITY       : Load entity type 'Land_Wreck_hb02_aban1_blue'
+05:58:17.585    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:17.605   ENTITY       : Load entity type 'Land_House_2W03'
+05:58:17.605    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:17.605   ENTITY       : Load entity type 'Land_House_2W03_Brown'
+05:58:17.605    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:17.709   ENTITY       : Load entity type 'Land_Wall_Gate_FenR_Big'
+05:58:17.709    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:17.709   ENTITY       : Load entity type 'Land_Wreck_sed02_aban1_yellow'
+05:58:17.709    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:17.709    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:17.709    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:18.164   ENTITY       : Load entity type 'Land_Wall_Gate_FenR_Big_Open'
+05:58:18.175    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:18.278   WORLD        : Create entity type 'Land_power_pole_wood1_lamp_amp'
+05:58:18.278    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASReceiverType'
+05:58:18.395   ENTITY       : Load entity type 'Land_Church2_2'
+05:58:18.395    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:18.628   ENTITY       : Load entity type 'Land_Wreck_sed01_aban2_wine'
+05:58:18.628    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:18.929   ENTITY       : Load entity type 'Land_Wreck_sed01_aban2_white'
+05:58:18.929    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:18.972   ENTITY       : Load entity type 'Land_Tenement_Small'
+05:58:18.972    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.972    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.972    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.990    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.990    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.990    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:18.990    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.568   ENTITY       : Load entity type 'Land_Tenement_Big'
+05:58:19.568    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.568    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.568    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.607    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.626    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.626    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.626    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.626    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.626    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:19.938   ENTITY       : Load entity type 'Land_City_Store'
+05:58:19.938    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:19.938    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:19.938    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:19.938    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:19.938    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:19.938   ENTITY       : Load entity type 'Land_Wreck_sed01_aban2_black'
+05:58:19.938    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:19.995   ENTITY       : Load entity type 'Land_Wreck_sed01_aban1_black'
+05:58:19.995    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:20.053   ENTITY       : Load entity type 'Land_Wreck_sed02_aban1_red'
+05:58:20.053    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:20.053    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:20.053    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:20.454   ENTITY       : Load entity type 'Land_Wreck_hb01_aban1_blue'
+05:58:20.454    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:20.454    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:20.454   ENTITY       : Load entity type 'Land_City_School'
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin6' is missing geometry components for selection 'DoorsTwin6', check model+config
+05:58:20.454    ENTITY    (W): Door 'DoorsTwin7' is missing geometry components for selection 'DoorsTwin7', check model+config
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.454    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.484    ENTITY    (W): Unknown object class 'thing' (dz\structures\proxy_buildingparts\lightningcond\lightningconductormiddle\lightningconductormiddle.p3d)
+05:58:20.754   ENTITY       : Load entity type 'Land_Garage_Row_Small'
+05:58:20.754    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:20.754    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:20.754    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:20.924   ENTITY       : Load entity type 'Land_Wreck_sed02_aban1_grey'
+05:58:20.924    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:20.924    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:20.924    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:20.962   ENTITY       : Load entity type 'Land_Wreck_hb01_aban1_white'
+05:58:20.962    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:20.962    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:21.103   ENTITY       : Load entity type 'Land_Wreck_hb02_aban1_red'
+05:58:21.103    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:21.251   ENTITY       : Load entity type 'Land_Wreck_hb01_aban2_green'
+05:58:21.251    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:21.251    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:21.489   ENTITY       : Load entity type 'Land_HouseBlock_2F8'
+05:58:21.489    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.505   ENTITY       : Load entity type 'Land_HouseBlock_2F_Corner'
+05:58:21.505    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.505    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:21.505   ENTITY       : Load entity type 'Land_HouseBlock_1F4'
+05:58:21.505    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.660   ENTITY       : Load entity type 'Land_House_2W02'
+05:58:21.660    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.704   ENTITY       : Load entity type 'Land_HouseBlock_2F1'
+05:58:21.704    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.704    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:21.704   ENTITY       : Load entity type 'Land_HouseBlock_2F2'
+05:58:21.704    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.704    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:21.704    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:21.704    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:21.722    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:21.943   ENTITY       : Load entity type 'Land_Garage_Small'
+05:58:21.943    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.943   ENTITY       : Load entity type 'Land_House_2W04_Yellow'
+05:58:21.943    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:21.978   ENTITY       : Load entity type 'Land_HouseBlock_1F1'
+05:58:21.978    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:21.978    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:21.978    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:22.116   ENTITY       : Load entity type 'Land_Church3'
+05:58:22.116    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.457   ENTITY       : Load entity type 'Land_HouseBlock_3F2'
+05:58:22.457    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.457    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:22.470   ENTITY       : Load entity type 'Land_HouseBlock_3F_Corner1'
+05:58:22.470    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.470    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:22.470    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:22.470    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:22.470    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:22.584   ENTITY       : Load entity type 'Land_Wreck_hb02_aban1_black'
+05:58:22.584    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:22.584   ENTITY       : Load entity type 'Land_HouseBlock_2F6'
+05:58:22.584    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.614   ENTITY       : Load entity type 'Land_Wreck_sed01_aban1_wine'
+05:58:22.614    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:22.744   ENTITY       : Load entity type 'Land_Workshop4'
+05:58:22.744    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.752   ENTITY       : Load entity type 'Land_Workshop2'
+05:58:22.752    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:22.862   WORLD        : Create entity type 'Land_power_pole_conc4_lamp_amp'
+05:58:22.862    ENTITY    (E): Type 'HouseType' must be inherited from class 'PASReceiverType'
+05:58:23.020   ENTITY       : Load entity type 'Land_Wreck_sed02_aban2_red'
+05:58:23.020    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:23.020    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:23.020    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:23.227   ENTITY       : Load entity type 'Land_HouseBlock_1F3'
+05:58:23.227    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.385   ENTITY       : Load entity type 'Land_HouseBlock_2F4'
+05:58:23.385    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.598   ENTITY       : Load entity type 'Land_HouseBlock_2F9'
+05:58:23.598    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.631   ENTITY       : Load entity type 'Land_Wreck_sed02_aban2_yellow'
+05:58:23.631    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:23.631    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:23.631    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:23.816   ENTITY       : Load entity type 'Land_Wreck_hb01_aban2_blue'
+05:58:23.816    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:23.816    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:23.829   ENTITY       : Load entity type 'Land_Rail_Station_Big'
+05:58:23.829    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.898   ENTITY       : Load entity type 'Land_Wall_Gate_FenG_Big_Open'
+05:58:23.898    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.907   ENTITY       : Load entity type 'Land_City_PoliceStation'
+05:58:23.907    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:23.907    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:23.907    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:24.143   ENTITY       : Load entity type 'Land_Wreck_sed02_aban2_grey'
+05:58:24.143    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:24.143    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:24.143    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:24.178   ENTITY       : Load entity type 'Land_Garage_Row_Big'
+05:58:24.178    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.178    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:24.178    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:24.178    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:24.221   ENTITY       : Load entity type 'Land_City_Hospital'
+05:58:24.221    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.393   ENTITY       : Load entity type 'Land_Container_1Bo'
+05:58:24.393    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.393    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:24.424   ENTITY       : Load entity type 'Land_City_Store_WithStairs'
+05:58:24.424    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.424    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:24.424    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:24.424    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:24.424    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:24.598   ENTITY       : Load entity type 'Land_House_2W04'
+05:58:24.598    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.676   ENTITY       : Load entity type 'Land_Office2'
+05:58:24.676    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:24.676    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:24.676    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:24.676    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:24.676    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:24.910   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_50x50.p3d)
+05:58:25.767   ENTITY       : Load entity type 'Land_House_1W12_Brown'
+05:58:25.767    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:25.767    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:25.767    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:26.097   ENTITY       : Load entity type 'Land_House_1W08_Brown'
+05:58:26.097    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:26.097    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:26.097    ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:27.270   ENTITY       : Load entity type 'Land_Wreck_hb01_aban2_white'
+05:58:27.270    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:27.270    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:27.627   ENTITY       : Load entity type 'Land_Office1'
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin3' is missing geometry components for selection 'DoorsTwin3', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin4' is missing geometry components for selection 'DoorsTwin4', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin5' is missing geometry components for selection 'DoorsTwin5', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin6' is missing geometry components for selection 'DoorsTwin6', check model+config
+05:58:27.627    ENTITY    (W): Door 'DoorsTwin7' is missing geometry components for selection 'DoorsTwin7', check model+config
+05:58:27.960   ENTITY       : Load entity type 'Land_Workshop5'
+05:58:27.960    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:27.960   ENTITY       : Load entity type 'Land_Factory_Small'
+05:58:27.960    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:27.975    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:28.951   ENTITY       : Load entity type 'Land_Wreck_hb01_aban1_green'
+05:58:28.951    ENTITY    (W): Door 'Doors1' is missing geometry components for selection 'Doors1', check model+config
+05:58:28.951    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:30.330   ENTITY       : Load entity type 'Land_Mil_Barracks3'
+05:58:30.330    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.424   ENTITY       : Load entity type 'Land_wreck_truck01_aban2_firetruck'
+05:58:30.424    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:30.424    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.424    ENTITY    (W): Door 'Doors5' is missing geometry components for selection 'Doors5', check model+config
+05:58:30.424    ENTITY    (W): Door 'Doors6' is missing geometry components for selection 'Doors6', check model+config
+05:58:30.424    ENTITY    (W): Door 'Doors7' is missing geometry components for selection 'Doors7', check model+config
+05:58:30.424    ENTITY    (W): Door 'Doors8' is missing geometry components for selection 'Doors8', check model+config
+05:58:30.424    ENTITY    (W): Door 'Doors9' is missing geometry components for selection 'Doors9', check model+config
+05:58:30.439   ENTITY       : Load entity type 'Land_wreck_truck01_aban1_firetruck'
+05:58:30.439    ENTITY    (W): Door 'Doors2' is missing geometry components for selection 'Doors2', check model+config
+05:58:30.439    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.439    ENTITY    (W): Door 'Doors5' is missing geometry components for selection 'Doors5', check model+config
+05:58:30.439    ENTITY    (W): Door 'Doors6' is missing geometry components for selection 'Doors6', check model+config
+05:58:30.439    ENTITY    (W): Door 'Doors7' is missing geometry components for selection 'Doors7', check model+config
+05:58:30.439    ENTITY    (W): Door 'Doors8' is missing geometry components for selection 'Doors8', check model+config
+05:58:30.439    ENTITY    (W): Door 'Doors9' is missing geometry components for selection 'Doors9', check model+config
+05:58:30.486   ENTITY       : Load entity type 'Land_Container_1Moh'
+05:58:30.486    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.486   ENTITY       : Load entity type 'Land_Rail_Warehouse_Small'
+05:58:30.486    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.486    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:30.502   ENTITY       : Load entity type 'Land_Container_1Aoh'
+05:58:30.502    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.674   ENTITY       : Load entity type 'Land_Village_HealthCare'
+05:58:30.674    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:30.674    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:32.287   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_38_01.p3d)
+05:58:32.287   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_38_02.p3d)
+05:58:33.783   ENTITY       : Load entity type 'Land_Farm_CowshedA'
+05:58:33.783    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:33.783    ENTITY    (W): Door 'DoorsTwin2' is missing geometry components for selection 'DoorsTwin2', check model+config
+05:58:33.783   ENTITY       : Load entity type 'Land_Farm_CowshedC'
+05:58:33.783    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:34.379   ENTITY       : Load entity type 'Land_CementWorks_Hall2_Brick'
+05:58:34.379    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:34.489   ENTITY       : Load entity type 'Land_Wreck_offroad02_aban2'
+05:58:34.489    ENTITY    (W): Door 'Doors3' is missing geometry components for selection 'Doors3', check model+config
+05:58:34.767   ENTITY       : Load entity type 'Land_Mil_Airfield_HQ'
+05:58:34.767    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:34.830   ENTITY       : Load entity type 'Land_Mil_Barracks1'
+05:58:34.830    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:35.065   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_06.p3d)
+05:58:35.096   WORLD        : Create entity type 'Land_radio_panelbig'
+05:58:35.096    ENTITY    (E): Type 'HouseType' must be inherited from class 'StaticTransmitterType'
+05:58:35.185   ENTITY       : Load entity type 'Land_Radio_building'
+05:58:35.185    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:35.807   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_50x50.p3d)
+05:58:37.079   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_50x50.p3d)
+05:58:37.124   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_50x50.p3d)
+05:58:37.372   ENTITY       : Load entity type 'Land_Garage_Big'
+05:58:37.372    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:37.533   ENTITY       : Load entity type 'Land_Tisy_HQ'
+05:58:37.533    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:38.464   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_20.p3d)
+05:58:38.875   ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_02.p3d)
+05:58:39.993   ENTITY       : Load entity type 'Land_Office_Municipal2'
+05:58:39.993    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:40.131   ENTITY       : Load entity type 'Land_HouseBlock_5F'
+05:58:40.131    ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:44.695  ENTITY       : Load entity type 'Land_Airfield_Small_Control'
+05:58:44.695   ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:44.710   ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:44.730   ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:44.730   ENTITY    (W): Unknown object class 'thing' (dz\structures\furniture\eletrical_appliances\washing_machine\washing_machine.p3d)
+05:58:45.925  ENTITY       : Load entity type 'Land_Boathouse'
+05:58:45.925   ENTITY    (W): Door 'DoorsTwin1' is missing geometry components for selection 'DoorsTwin1', check model+config
+05:58:46.292  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:46.292  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:47.033  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_small_06_moss.p3d)
+05:58:50.079  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:50.095  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_37_04_moss.p3d)
+05:58:50.095  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:50.095  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:50.095  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_50x50_moss.p3d)
+05:58:51.265  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_39_03.p3d)
+05:58:51.265  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_39_01.p3d)
+05:58:51.265  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_39_04.p3d)
+05:58:51.265  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_big_39_02.p3d)
+05:58:53.381  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_30_01_moss.p3d)
+05:58:53.381  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_30_04_moss.p3d)
+05:58:53.381  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_30_02_moss.p3d)
+05:58:53.391  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_38_04_moss.p3d)
+05:58:53.391  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_32_03_moss.p3d)
+05:58:53.391  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_32_02_moss.p3d)
+05:58:53.391  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_38_02_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_32_01_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_40_01_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_40_03_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_40_02_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_40_04_moss.p3d)
+05:58:53.408  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_30_03_moss.p3d)
+05:58:56.376  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_19.p3d)
+05:58:56.376  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_27.p3d)
+05:58:56.394  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\pond_small_25.p3d)
+05:59:41.552  WORLD     (E): PRESET LOAD ERROR: Spawnable type '(null)' could not load preset item 'Flaregun' because it is ignored.
+05:59:41.552  WORLD     (E): PRESET LOAD ERROR: Spawnable type '(null)' could not load preset item 'Ammo_Flare' because it is ignored.
+05:59:41.552  WORLD     (E): PRESET LOAD ERROR: Spawnable type '(null)' could not load preset item 'Ammo_FlareRed' because it is ignored.
+05:59:41.552  WORLD     (E): PRESET LOAD ERROR: Spawnable type '(null)' could not load preset item 'Ammo_FlareGreen' because it is ignored.
+05:59:41.552  WORLD     (E): PRESET LOAD ERROR: Spawnable type '(null)' could not load preset item 'Ammo_FlareBlue' because it is ignored.
+06:02:47.245 NETWORK      : Network simulation
+06:02:47.245  WORLD        : Create entity type 'SurvivorM_Quinn'
+06:02:47.245   RESOURCES    : GetResourceObject @"{934CA9D85BFC36AB}dz/characters/bodies/player_testing.xob"
+06:02:47.245    MATERIAL  (E): Object dz/characters/bodies/player_testing.xob - cannot load material cross_red.emat
+06:03:05.224   AUDIO        : Loading SoundSet 'Gag_Drowning_SoundVoice_Char_SoundSet'
+06:03:05.224    AUDIO     (E): Sound set 'Gag_Drowning_SoundVoice_Char_SoundSet' references missing sound shader 'Drowning_male_2_gag_SoundVoice_Char_SoundShader'
+06:03:05.224   AUDIO        : Loading SoundSet 'Gag_UnderwaterBreathHold_SoundVoice_Char_SoundSet'
+06:03:05.224    AUDIO     (E): Sound set 'Gag_UnderwaterBreathHold_SoundVoice_Char_SoundSet' references missing sound shader 'UnderwaterBreathHold_male_2_gag_SoundVoice_Char_SoundShader'
+06:03:05.224   AUDIO        : Loading SoundSet 'Motohelmet_pushHeavy_SoundVoice_Char_SoundSet'
+06:03:05.224    AUDIO     (E): Sound set 'Motohelmet_pushHeavy_SoundVoice_Char_SoundSet' references missing sound shader 'pushHeavy_female_1_motohelmet_SoundVoice_Char_SoundShader'
+06:03:05.426  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_29_02_moss.p3d)
+06:03:05.426  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_28_03_moss.p3d)
+06:03:05.426  ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_29_04_moss.p3d)
+06:03:05.505 ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_28_04_moss.p3d)
+06:03:05.517 ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_small_01_moss.p3d)
+06:03:05.521 ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_28_01_moss.p3d)
+06:03:05.521 ENTITY    (W): Unknown object class 'pond' (dz\water\ponds\moss\pond_big_28_02_moss.p3d)
+06:11:50.858 RESOURCES (E): ==== Resource leaks ====
+06:11:50.858 RESOURCES (E): system/system.edds   1

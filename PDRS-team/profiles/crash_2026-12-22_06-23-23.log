@@ -1,0 +1,36 @@
+---------------------------------------------
+Log C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\profiles\crash_2026-12-22_06-23-23.log started at 2026-12-22 06:48:11 (2026-12-22 14:48:11 UTC)
+
+
+
+------------------------------------
+22.12 2026 06:48:11
+Unhandled exception
+
+Program: C:\Program Files (x86)\Steam\steamapps\common\DayZServer\DayZServer_x64.exe
+Reason: Access violation. Illegal read by 0x7ff72cc961f0 at 0x19d6a46b178
+
+SymGetSymFromAddr:487, addr:0x7ff72cc961f0
+[CDPInitServer]: ??? addr:0x7ff72d4f6d9f
+[CDPInitServer]: ??? addr:0x7ff72d4f707e
+[CDPInitServer]: ??? addr:0x7ff72d4f6e83
+[CDPInitServer]: ??? addr:0x7ff72d4c9134
+SymGetSymFromAddr:487, addr:0x7ff72ccb6ed7
+SymGetSymFromAddr:487, addr:0x7ff72cbf5918
+SymGetSymFromAddr:487, addr:0x7ff72cc964d2
+SymGetSymFromAddr:487, addr:0x7ff72ccb6409
+[CDPInitServer]: ??? addr:0x7ff72d4d3365
+SymGetSymFromAddr:487, addr:0x7ff72d071c2a
+SymGetSymFromAddr:487, addr:0x7ff72d073d4e
+[CDPInitServer]: ??? addr:0x7ff72d4246ce
+SymGetSymFromAddr:487, addr:0x7ff72d07da18
+SymGetSymFromAddr:487, addr:0x7ff72cbcd8e0
+[CDPInitServer]: ??? addr:0x7ff72da8958a
+[BaseThreadInitThunk]: ??? addr:0x7ffa1a134ed0
+[RtlUserThreadStart]: ??? addr:0x7ffa1b20e39b
+[RtlUserThreadStart]: ??? addr:0x7ffa1b20e39b
+
+
+
+Runtime mode
+CLI params: port 2302 config C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\Host.cfg profiles C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\profiles mission C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\PDRS-team.chernarusplus mod C:\Program Files (x86)\Steam\steamapps\workshop\content\221100\2646817942;C:\Users\Administrator\Desktop\PDRS-team-TEST\PDRS-team\@PDRS-team noPause  dologs  adminlog  
