@@ -113,6 +113,7 @@ modded class MissionGameplay
     protected int BT_LastRevision = -1;
     protected PlayerBase BT_LastOwner;
     protected int BT_LastSecond = -1;
+    protected int BT_LastRestartSecond = -2;
 
     void BT_Draw(PlayerBase player)
     {
@@ -171,6 +172,25 @@ modded class MissionGameplay
             else count.SetColor(ARGB(255,255,207,118));
         }
         BT_Panel.Show(true);
+        int restartLeft=player.BT_RestartSeconds;
+        if (restartLeft>0)
+            restartLeft=Math.Max(0,restartLeft - (GetGame().GetTime() - player.BT_RestartSyncTime)/1000);
+        if (BT_LastRestartSecond!=restartLeft)
+        {
+            BT_LastRestartSecond=restartLeft;
+            TextWidget restartClock=TextWidget.Cast(BT_Panel.FindAnyWidget("RestartClock"));
+            if (restartLeft>0)
+            {
+                int restartHours=restartLeft/3600;
+                int restartMinutes=(restartLeft/60)%60;
+                int restartSeconds=restartLeft%60;
+                restartClock.SetText("Рестарт " + restartHours.ToStringLen(2) + ":" + restartMinutes.ToStringLen(2) + ":" + restartSeconds.ToStringLen(2));
+            }
+            else if (restartLeft==0)
+                restartClock.SetText("Рестарт после раунда");
+            else
+                restartClock.SetText("");
+        }
     }
     protected PlayerBase BT_Dead;
     protected int BT_RespawnAt;

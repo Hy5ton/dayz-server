@@ -2,8 +2,17 @@ class CfgPatches
 {
  class PDRSTeam
  {
-  units[]={}; weapons[]={}; requiredVersion=0.1;
-  requiredAddons[]={"DZ_Data","DZ_Scripts"};
+  units[]={"PDRS_RoundFlag"}; weapons[]={}; requiredVersion=0.1;
+  requiredAddons[]={"DZ_Data","DZ_Scripts","DZ_Gear_Camping"};
+ };
+};
+class CfgVehicles
+{
+ class StaticFlagPole;
+ class PDRS_RoundFlag: StaticFlagPole
+ {
+  scope=2;
+  displayName="Флаг раунда";
  };
 };
 class CfgMods

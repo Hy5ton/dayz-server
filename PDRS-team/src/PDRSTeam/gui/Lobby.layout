@@ -1,6 +1,6 @@
 FrameWidgetClass BTBoard {
  position 0 24
- size 532 164
+ size 532 180
  hexactpos 1
  vexactpos 1
  hexactsize 1
@@ -9,6 +9,21 @@ FrameWidgetClass BTBoard {
  halign center_ref
  scaled 1
  {
+TextWidgetClass RestartClock {
+ position 0 157
+ size 532 18
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ ignorepointer 1
+ font "gui/fonts/sdf_MetronBook72"
+ "text color" 0.75 0.81 0.84 0.8
+ "exact text" 1
+ "exact text size" 11
+ "text halign" center
+ "text valign" center
+}
 PanelWidgetClass RedBlock {
  position 50 0
  size 151 52

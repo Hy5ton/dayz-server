@@ -22,6 +22,8 @@ class PDRSRules
     int spareMags, ammoSets, outsideSeconds;
     int roundSeconds, breakSeconds, wins;
     vector red, blue, lobby;
+    vector flagPosition;
+    ref array<vector> flagPositions;
     ref array<string> guns;
 }
 // Loadouts are server-owned JSON data. No client PBO edits are necessary.
@@ -74,6 +76,7 @@ class BTPendingKit
     int presetIndex = -1;
     bool largeBag;
     bool compactMags;
+    bool respawn;
 }
 class PDRSMission: MissionServer
 {
@@ -85,6 +88,7 @@ class PDRSMission: MissionServer
     ref map<string,bool> largerBagNeeded = new map<string,bool>;
     ref map<string,bool> compactMagsNeeded = new map<string,bool>;
     ref map<string, PlayerBase> active = new map<string, PlayerBase>;
+    ref array<string> awaitingRespawn = new array<string>;
     ref map<string, int> sides = new map<string, int>;
     ref array<Man> online = new array<Man>;
     int redWins, blueWins, deadline, rounds;
@@ -104,20 +108,22 @@ class PDRSMission: MissionServer
     bool stopping;
     int emptySince = -1;
     bool stopAnnounced;
+    int restartAt;
+    int restartExitAt;
+    PDRS_RoundFlag roundFlag;
+    ref array<vector> flagSites = new array<vector>;
+    int currentFlagSite = -1;
+    int pendingFlagSite = -1;
     ref map<string, ref BTPendingKit> kitTickets = new map<string, ref BTPendingKit>;
     ref array<string> seats = new array<string>;
-    bool paused, badStats, dirty;
+    bool paused, dirty;
     int nextSave;
     void InitTools()
     {
         string err;
-        if (FileExist("$profile:BT_stats.json") && !JsonFileLoader<BTBook>.LoadFile("$profile:BT_stats.json",book,err))
-        {
-            Print("[TVT] Stats read failed: " + err);
-            badStats=true;
-            book=new BTBook;
-        }
-        if (!book.rows) {book=new BTBook; badStats=true;}
+        dirty=true;
+        SaveBook();
+        Print("[TVT] Player statistics reset for this server session");
         if (!JsonFileLoader<BTPermissions>.LoadFile("$profile:BT_admins.json",permissions,err) || !permissions.admins)
         {
             Print("[TVT] Admin list unavailable; no admins. " + err);
@@ -128,7 +134,7 @@ class PDRSMission: MissionServer
     }
     void SaveBook()
     {
-        if (!dirty || badStats) return;
+        if (!dirty) return;
         string err;
         if (JsonFileLoader<BTBook>.SaveFile("$profile:BT_stats.json",book,err)) dirty=false;
         else Print("[TVT] Stats save failed: " + err);
@@ -170,6 +176,7 @@ class PDRSMission: MissionServer
         if (!active.Contains(uid) || active.Get(uid)!=victim) return;
         active.Remove(uid);
         kitTickets.Remove(uid);
+        if (awaitingRespawn.Find(uid)<0) awaitingRespawn.Insert(uid);
         if (!live || practice) return;
         PlayerBase attacker=PlayerBase.Cast(killer);
         EntityAI weapon=EntityAI.Cast(killer);
@@ -361,7 +368,7 @@ class PDRSMission: MissionServer
         if (op=="save")
         {
             SaveBook();
-            if (badStats || dirty) return "Ошибка сохранения. Проверь script.log";
+            if (dirty) return "Ошибка сохранения. Проверь script.log";
             return "Статистика сохранена";
         }
         if (op=="team")
@@ -402,6 +409,7 @@ class PDRSMission: MissionServer
         {
             paused=op=="hold";
             live=false;
+            roundFlag.BT_SetCaptureOpen(false);
             practice=false;
             deadline=0;
             bannerUntil=0;
@@ -452,7 +460,14 @@ class PDRSMission: MissionServer
             Error("[TVT] Not enough safe spawn positions. Check rules.json.");
             return;
         }
+        if (!PrepareFlagSites() || !PlaceRoundFlag(0))
+        {
+            Error("[TVT] No usable round flag position. Check rules.json and script.log.");
+            return;
+        }
+        restartAt=GetGame().GetTime()/1000 + SecondsUntilRestart();
         InitTools();
+        PDRS_RoundFlag.BT_Captured.Insert(OnRoundFlagCaptured);
         GetDayZGame().Event_OnRPC.Insert(BT_OnJoin);
         hooksRegistered=true;
         Print("[TVT] Tactical Flava selectable presets");
@@ -468,8 +483,10 @@ class PDRSMission: MissionServer
             {
                 GetDayZGame().Event_OnRPC.Remove(BT_OnJoin);
                 GetGame().GetCallQueue(CALL_CATEGORY_SYSTEM).Remove(Tick);
+                GetGame().GetCallQueue(CALL_CATEGORY_SYSTEM).Remove(IssueRespawnKit);
             }
             if (PlayerBase.BT_Death) PlayerBase.BT_Death.Remove(BT_Killed);
+            PDRS_RoundFlag.BT_Captured.Remove(OnRoundFlagCaptured);
             hooksRegistered=false;
         }
         SaveBook();
@@ -482,7 +499,7 @@ class PDRSMission: MissionServer
         online.Clear();
         issued.Clear();
         participated.Clear();
-        Print("[TVT] shutdown: callbacks detached; stats dirty=" + dirty + "; invalid stats=" + badStats + "; engine owns entity cleanup");
+        Print("[TVT] shutdown: callbacks detached; stats dirty=" + dirty + "; engine owns entity cleanup");
     }
     override void OnMissionFinish()
     {
@@ -569,6 +586,63 @@ class PDRSMission: MissionServer
     vector Spot(int team, int idx)
     {
         return pads.Get(team*20+idx);
+    }
+    bool PrepareFlagSites()
+    {
+        array<vector> positions=cfg.flagPositions;
+        if (!positions || !positions.Count())
+        {
+            positions=new array<vector>;
+            vector fallback=cfg.flagPosition;
+            if (fallback==vector.Zero) fallback=(cfg.red+cfg.blue)*0.5;
+            positions.Insert(fallback);
+        }
+        foreach (vector position:positions)
+        {
+            position[1]=GetGame().SurfaceY(position[0],position[2]);
+            if (!ClearFlagSite(position))
+            {
+                Print("[TVT] Flag site obstructed or uneven: " + position.ToString());
+                return false;
+            }
+            flagSites.Insert(position);
+        }
+        return flagSites.Count()>0;
+    }
+    bool ClearFlagSite(vector position)
+    {
+        for (int x=-1; x<=1; x++)
+        {
+            for (int z=-1; z<=1; z++)
+            {
+                vector sample=position+Vector(x*5,0,z*5);
+                sample[1]=GetGame().SurfaceY(sample[0],sample[2]);
+                if (Math.AbsFloat(sample[1] - position[1])>1.5 || !ClearPad(sample)) return false;
+            }
+        }
+        return true;
+    }
+    bool PlaceRoundFlag(int index)
+    {
+        if (roundFlag && currentFlagSite==index) return true;
+        vector position=flagSites.Get(index);
+        PDRS_RoundFlag nextFlag=PDRS_RoundFlag.Cast(GetGame().CreateObjectEx("PDRS_RoundFlag",position,ECE_SETUP | ECE_NOPERSISTENCY_WORLD));
+        if (!nextFlag) return false;
+        if (!nextFlag.BT_Build())
+        {
+            GetGame().ObjectDelete(nextFlag);
+            return false;
+        }
+        if (roundFlag) GetGame().ObjectDelete(roundFlag);
+        roundFlag=nextFlag;
+        currentFlagSite=index;
+        foreach (Man person:online)
+        {
+            PlayerBase player=PlayerBase.Cast(person);
+            if (player) player.BT_NextMap=0;
+        }
+        Print("[TVT] Round flag at " + position.ToString());
+        return true;
     }
     bool HasClass(string configRoot, string className)
     {
@@ -1148,6 +1222,7 @@ class PDRSMission: MissionServer
     }
     override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
     {
+        player.BT_SpawnTimeMs=GetGame().GetTime();
         WaitHere(player,false);
     }
     override void InvokeOnConnect(PlayerBase player, PlayerIdentity identity)
@@ -1203,7 +1278,9 @@ class PDRSMission: MissionServer
         p.BT_OutsideEnd=0;
         RestorePlayer(p);
         BTPendingKit ticket=new BTPendingKit;
+        ticket.respawn=awaitingRespawn.Find(uid)>=0;
         ticket.due=GetGame().GetTime()+1000;
+        if (ticket.respawn) ticket.due=GetGame().GetTime();
         p.MessageStatus("Подготовка пресета: опусти оружие и закончи текущее действие.");
         kitTickets.Set(uid,ticket);
     }
@@ -1218,6 +1295,8 @@ class PDRSMission: MissionServer
             RestorePlayer(p);
             p.SetAllowDamage(live);
             kitTickets.Remove(uid);
+            int respawnIndex=awaitingRespawn.Find(uid);
+            if (respawnIndex>=0) awaitingRespawn.RemoveOrdered(respawnIndex);
             Print("[TVT-SYNC] kit ready team="+team+" roots="+p.GetInventory().AttachmentCount()+" health="+p.GetHealth("","Health")+" blood="+p.GetHealth("","Blood")+" shock="+p.GetHealth("","Shock"));
             return true;
         }
@@ -1228,7 +1307,7 @@ class PDRSMission: MissionServer
             if (HasKit(p)) ClearKit(p);
             ticket.phase=1;
             ticket.due=ms+1000;
-            return false;
+            if (!ticket.respawn || HasKit(p)) return false;
         }
         if (ticket.phase==1)
         {
@@ -1242,9 +1321,14 @@ class PDRSMission: MissionServer
             p.SetPosition(Spot((team+rounds)%2,p.BT_Slot));
             ticket.phase=2;
             ticket.due=ms+2000;
+            if (ticket.respawn && p.BT_SpawnTimeMs>0)
+            {
+                ticket.due=Math.Max(ms+1000,p.BT_SpawnTimeMs+3000);
+                GetGame().GetCallQueue(CALL_CATEGORY_SYSTEM).CallLater(IssueRespawnKit,ticket.due - ms,false,uid,p.BT_SpawnTimeMs);
+            }
             return false;
         }
-        if (!live)
+        if (!live && !ticket.respawn)
         {
             vector anchor=Spot((team+rounds)%2,p.BT_Slot);
             if (vector.Distance(anchor,p.GetPosition())>12)
@@ -1306,6 +1390,7 @@ class PDRSMission: MissionServer
             // No partially equipped/invulnerable players in a competitive round.
             paused=true;
             live=false;
+            roundFlag.BT_SetCaptureOpen(false);
             practice=false;
             deadline=0;
             active.Clear();
@@ -1321,6 +1406,16 @@ class PDRSMission: MissionServer
         ticket.phase=3;
         ticket.due=ms+2000;
         return false;
+    }
+    void IssueRespawnKit(string uid, int spawnTimeMs)
+    {
+        if (stopping || stopAnnounced || restartExitAt || paused || !kitTickets.Contains(uid) || !active.Contains(uid)) return;
+        PlayerBase player=active.Get(uid);
+        if (!player || player.BT_SpawnTimeMs!=spawnTimeMs || !player.IsAlive() || player.BT_Offline || !player.GetIdentity()) return;
+        BTPendingKit ticket=kitTickets.Get(uid);
+        if (!ticket.respawn || ticket.phase!=2) return;
+        int team=TeamOf(player);
+        if (team) AdvanceKit(player,uid,team - 1);
     }
     void PrepareNextRound()
     {
@@ -1418,6 +1513,7 @@ class PDRSMission: MissionServer
             client.SetAllowDamage(true);
         }
         live=true;
+        roundFlag.BT_SetCaptureOpen(!practice);
         deadline=now+cfg.roundSeconds;
         bannerUntil=0;
         if (practice) Say("Тренировка без очков. Ждём соперников.");
@@ -1427,41 +1523,50 @@ class PDRSMission: MissionServer
     {
         practice=false;
         live=false;
+        roundFlag.BT_SetCaptureOpen(false);
         deadline=0;
         PrepareNextRound();
     }
-    void FinishRound(int red, int blue, int now)
+    void OnRoundFlagCaptured(PDRS_RoundFlag flag, PlayerBase player)
+    {
+        if (!live || practice || paused || !flag || flag!=roundFlag || !flag.BT_CaptureOpen) return;
+        if (!player || !player.IsAlive() || player.IsUnconscious() || player.BT_Offline || !player.GetIdentity()) return;
+        string uid=player.GetIdentity().GetId();
+        if (!active.Contains(uid) || active.Get(uid)!=player || kitTickets.Contains(uid)) return;
+        int now=GetGame().GetTime()/1000;
+        int winner=TeamOf(player);
+        if (!winner || now>=deadline || vector.Distance(flag.GetPosition(),player.GetPosition())>3) return;
+        flag.AnimateFlagEx(0,player);
+        FinishRound(winner,now);
+    }
+    void FinishRound(int winner, int now)
     {
         if (!live || practice) return;
-        int winner=0;
         string result="НИЧЬЯ";
-        if (red > blue)
+        if (winner==1)
         {
-            winner=1;
             redWins++;
             result="ПОБЕДА КРАСНЫХ";
         }
-        else if (blue > red)
+        else if (winner==2)
         {
-            winner=2;
             blueWins++;
             result="ПОБЕДА СИНИХ";
         }
         string reason="Время вышло";
-        if (!red && !blue) reason="Обе команды выбыли";
-        else if (!red) reason="Красные выбыли";
-        else if (!blue) reason="Синие выбыли";
+        if (winner) reason="Флаг поднят";
         ScoreRound(winner);
         rounds++;
         bool finalWin = redWins >= cfg.wins || blueWins >= cfg.wins;
         string heading="РАУНД " + rounds + "   /   " + result;
         if (finalWin) heading="МАТЧ   /   " + result;
-        string details=reason + "    •    В живых " + red + " : " + blue + "    •    Счёт " + redWins + " : " + blueWins;
+        string details=reason + "    •    Счёт " + redWins + " : " + blueWins;
         // Only fixed server labels enter this payload. Player names travel separately.
         banner=winner.ToString() + "|" + heading + "|" + details;
         bannerUntil=now+12;
         Print("[TVT] " + banner);
         live=false;
+        roundFlag.BT_SetCaptureOpen(false);
         deadline=0;
         PrepareNextRound();
         if (finalWin)
@@ -1470,12 +1575,51 @@ class PDRSMission: MissionServer
             blueWins=0;
             rounds=0;
         }
+        pendingFlagSite=rounds%flagSites.Count();
     }
     string Clock(int seconds)
     {
         int mins = seconds / 60;
         int secs = seconds % 60;
         return mins.ToStringLen(2) + ":" + secs.ToStringLen(2);
+    }
+    int SecondsUntilRestart()
+    {
+        int hour, minute, second;
+        GetHourMinuteSecondUTC(hour,minute,second);
+        // 20:00 MSK is 17:00 UTC. The schedule repeats every two hours.
+        return 7200 - (((hour+7)%2)*3600 + minute*60 + second);
+    }
+    bool CheckScheduledRestart(int now)
+    {
+        if (now<restartAt || (live && !practice)) return false;
+        if (!restartExitAt)
+        {
+            restartExitAt=now+10;
+            live=false;
+            practice=false;
+            roundFlag.BT_SetCaptureOpen(false);
+            Say("Плановый рестарт сервера через 10 секунд.");
+        }
+        if (now<restartExitAt) return true;
+        FileHandle marker=OpenFile("$profile:tvt.restart",FileMode.WRITE);
+        if (!marker)
+        {
+            Print("[TVT] Cannot write scheduled restart marker; retrying");
+            restartExitAt=now+5;
+            return true;
+        }
+        FPrintln(marker,"scheduled");
+        CloseFile(marker);
+        foreach (Man person:online)
+        {
+            PlayerBase player=PlayerBase.Cast(person);
+            if (player && player.IsAlive() && player.GetIdentity() && !player.BT_Offline) player.Save();
+        }
+        Print("[TVT] Scheduled restart at the round boundary");
+        StopTVT();
+        GetGame().RequestExit(0);
+        return true;
     }
     void Tick()
     {
@@ -1498,6 +1642,7 @@ class PDRSMission: MissionServer
             if (!stopAnnounced)
             {
                 stopAnnounced=true;
+                roundFlag.BT_SetCaptureOpen(false);
                 Print("[TVT] shutdown requested; waiting for all players to disconnect");
                 Say("Сервер будет остановлен. Выйдите из игры для сохранения.");
             }
@@ -1526,6 +1671,13 @@ class PDRSMission: MissionServer
             practice=false;
             SaveBook();
             return;
+        }
+        if (CheckScheduledRestart(now)) return;
+        if (pendingFlagSite>=0)
+        {
+            if (!PlaceRoundFlag(pendingFlagSite))
+                Print("[TVT] Could not move the flag; keeping the previous site for this round");
+            pendingFlagSite=-1;
         }
         int red=0;
         int blue=0;
@@ -1583,7 +1735,7 @@ class PDRSMission: MissionServer
             {
                 if (!active.Contains(key) || active.Get(key)!=client)
                 {
-                    if (!practice || participated.Find(key)>=0)
+                    if (awaitingRespawn.Find(key)<0 && (!practice || participated.Find(key)>=0))
                     {
                         WaitHere(client);
                         continue;
@@ -1605,10 +1757,10 @@ class PDRSMission: MissionServer
             if (practice && red && blue)
             {
                 practice=false;
+                roundFlag.BT_SetCaptureOpen(true);
                 Say("Соперник в игре! До конца " + Clock(deadline-now));
             }
-            if (practice && !red && !blue) StopPractice();
-            else if (!practice && (red == 0 || blue == 0 || now >= deadline)) FinishRound(red,blue,now);
+            if (!practice && now>=deadline) FinishRound(0,now);
         }
         else if (ReadyForRound(red,blue,now)) StartRound(now,red,blue);
         int left=0;
@@ -1649,10 +1801,12 @@ class PDRSMission: MissionServer
             string summary="Убийства " + rec.kills + "    /    Смерти " + rec.deaths + "    /    Победы " + rec.wins;
             auto extra=new Param2<int,string>(who.BT_Warning,summary);
             GetGame().RPCSingleParam(who,PlayerBase.BT_INFO,extra,true,who.GetIdentity());
+            GetGame().RPCSingleParam(who,PlayerBase.BT_RESTART,new Param1<int>(Math.Max(0,restartAt - now)),true,who.GetIdentity());
             if (now >= who.BT_NextMap)
             {
                 ScriptRPC zoneRpc=new ScriptRPC();
                 zoneRpc.Write(cfg.zone);
+                zoneRpc.Write(roundFlag.GetPosition());
                 zoneRpc.Send(who,PlayerBase.BT_MAP,true,who.GetIdentity());
                 who.BT_NextMap=now+15;
             }

@@ -3,7 +3,7 @@ if (!$env:DAYZ_CLIENT){$env:DAYZ_CLIENT='C:\Program Files (x86)\Steam\steamapps\
 $exe=Join-Path $env:DAYZ_CLIENT 'DayZ_BE.exe'
 if (!(Test-Path $exe)){throw 'Set DAYZ_CLIENT to your DayZ directory'}
 $pdrs=Join-Path $PSScriptRoot '@PDRS-team'
-if (!(Test-Path "$pdrs\Addons\PDRS-team.pbo") -or !(Test-Path "$pdrs\Addons\PDRS-team.pbo.PDRSTeam05.bisign")){throw 'Missing signed PDRS-team mod'}
+if (!(Test-Path "$pdrs\Addons\PDRS-team.pbo") -or !(Test-Path "$pdrs\Addons\PDRS-team.pbo.PDRSTeam06.bisign")){throw 'Missing signed PDRS-team mod'}
 $tf=Join-Path $PSScriptRoot '2646817942'
 if (!(Test-Path "$tf\meta.cpp")){$tf=[IO.Path]::GetFullPath("$env:DAYZ_CLIENT\..\..\workshop\content\221100\2646817942")}
 if (!(Test-Path "$tf\meta.cpp") -or (Get-Content "$tf\meta.cpp" -Raw) -notmatch 'publishedid\s*=\s*2646817942;'){throw 'Subscribe to Tactical Flava (Steam Workshop 2646817942) and wait for download'}

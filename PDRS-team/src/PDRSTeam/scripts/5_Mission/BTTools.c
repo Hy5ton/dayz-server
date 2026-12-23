@@ -60,5 +60,15 @@ modded class MapMenu
             BT_Bounds.DrawLine(prev[0],prev[1],curr[0],curr[1],2,ARGB(255,255,124,39));
             prev=curr;
         }
+        if (p.BT_HasFlag)
+        {
+            vector flag=m_MapWidgetInstance.MapToScreen(p.BT_FlagPosition);
+            int color=ARGB(255,255,225,95);
+            float x=flag[0];
+            float y=flag[1];
+            BT_Bounds.DrawLine(x,y+5,x,y - 14,3,color);
+            BT_Bounds.DrawLine(x,y - 14,x+12,y - 10,3,color);
+            BT_Bounds.DrawLine(x+12,y - 10,x,y - 6,3,color);
+        }
     }
 }

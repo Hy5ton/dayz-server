@@ -6,11 +6,17 @@ modded class PlayerBase
     static const int BT_INFO = 7624151;
     static const int BT_MAP = 7624152;
     static const int BT_REPLY = 7624153;
+    static const int BT_RESTART = 7624154;
     static ref ScriptInvoker BT_Death = new ScriptInvoker();
     int BT_OutsideEnd;
     int BT_NextMap;
     int BT_NextCommand;
     int BT_Warning;
+    int BT_SpawnTimeMs;
+    int BT_RestartSeconds = -1;
+    int BT_RestartSyncTime;
+    bool BT_HasFlag;
+    vector BT_FlagPosition;
     string BT_Summary;
     string BT_UID;
     ref array<vector> BT_Region = new array<vector>;
@@ -35,6 +41,17 @@ modded class PlayerBase
 
     override void OnRPC(PlayerIdentity sender, int rpc_type, ParamsReadContext ctx)
     {
+        if (rpc_type==BT_RESTART)
+        {
+            if (GetGame().IsServer()) return;
+            Param1<int> restart;
+            if (ctx.Read(restart) && restart)
+            {
+                BT_RestartSeconds=restart.param1;
+                BT_RestartSyncTime=GetGame().GetTime();
+            }
+            return;
+        }
         if (rpc_type==BT_INFO)
         {
             if (GetGame().IsServer()) return;
@@ -50,7 +67,16 @@ modded class PlayerBase
         {
             if (GetGame().IsServer()) return;
             array<vector> region = new array<vector>;
-            if (ctx.Read(region)) BT_Region=region;
+            if (ctx.Read(region))
+            {
+                BT_Region=region;
+                vector flagPosition;
+                if (ctx.Read(flagPosition))
+                {
+                    BT_FlagPosition=flagPosition;
+                    BT_HasFlag=true;
+                }
+            }
             return;
         }
         if (rpc_type==BT_REPLY)
